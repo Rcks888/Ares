@@ -5454,6 +5454,59 @@ BSP`), every other mutation consistent, no FAIL.
   Design only, no code; done when the design is reviewed. Also check
   `auth.log` failed-password lines after key-only, and journal retention.
 
+### 2026-11-30 (Mon) — Fri 27 Nov cycles (early close 18:00 UTC)
+
+Base `60702ba`. 4 cycles: `d4c0ea6` `6bca7cb` `349ba8b` `1723c3d`. Both tools
+**PASS**.
+- Heartbeats scheduled, `repository_commit` = parent each cycle, attempted =
+  written (4, 0, 0, 4), no write failures or incomplete records, no health
+  lines; cycle commits touch `logs/` only.
+- Parity 5/5 MATCH in both reports, `would_change_action` False.
+- Monitors 7–8 s (16:10, 17:30 UTC, both inside the shortened session),
+  5 positions, none skipped, no state save.
+- Queue events: BSP, ANF, SNY kept in both reports (drift at 21:01: BSP
+  −2.72%, ANF +4.27%, SNY +2.77%). 0 signals. Queue BSP, ANF, SNY (3/10).
+- **SGRY new peak** at the 21:00 report: $26.98 → $27.16 (Friday close),
+  trail $24.28 → $24.44 (= 0.9 × peak). TP $27.47 not reached. Written by
+  the report run; parity MATCH.
+- No fills or closes: clean sample 13, W 3/13, −$94.47; 5/5 slots.
+- System: ⚠️ stall 2375 ms over 16.5 h ("memory pressure event", largest so
+  far in this pattern; 33 ms in the next 7.5 h). Swap 296 MB, 5 MB paged
+  out, RAM ~1 GB free. Recorded; no Ares impact seen (monitors and reports
+  on time).
+- **Group B issue 4 design drafted** (`docs/DESIGN_step3b_group_b_issue4.md`,
+  design only). VPS evidence (owner):
+  - E1: venv `ib_insync` 0.9.86, `IB.RequestTimeout` 0, `reqHistoricalData`
+    default `timeout=60`, `qualifyContracts` has no timeout. So the two
+    80-minute hangs can only have been in `qualifyContracts` (inference).
+  - E2: `cron.log` holds exactly three `Error 326` refusals (1 Oct, 23 Oct,
+    17 Nov) and no gateway connectivity errors: the three known hangs are
+    the only ones. Each hang ended seconds after such a refusal.
+- **A4 follow-ups (key-only since 23 Nov):**
+  - `auth.log.1` (22–29 Nov): 10,789 failed password lines; last one
+    2026-11-23 08:20:21 UTC, inside the rollback rehearsal (password login
+    briefly back on). `auth.log` (from 29 Nov): **0** failed password, 366
+    connections closed before authentication. Password guessing has stopped.
+  - Accepted logins in both files: password from 113.21.132.122 (home) and
+    24.239.153.157 (VPN B), both 23 Nov before key-only; publickey 1 from
+    198.211.111.194 (DigitalOcean console test), 10 from 24.239.153.157 and
+    3 from **24.239.153.156** (new address next to VPN B; owner to confirm).
+    Since 23 Nov only the owner's passphrase key can log in.
+  - Journal now starts 2026-11-22 20:36 UTC: about **8 days** in 43.9 MB
+    (was 2.4 days), because the sshd noise stopped.
+- **Issue 4 design review round 1** (bundle `..._issue4_v1`): **CHANGES
+  REQUIRED**. Diagnosis, B4.1–B4.5, Q-B1–Q-B3, Q-B5–Q-B7 ACCEPT (two-stage
+  deployment; probe log outside the repo). Blocking: Q-B4 (a) REJECT, so a
+  report that cannot get the lock in 15 min must skip and alert, never run
+  unlocked. Design v2 makes that change and adds a holder line naming
+  the run that holds the lock (Q-B8). Round 2 bundle `..._issue4_v2` sent.
+- **Round 2: APPROVED.** Q-B4 blocker closed (lock fails closed; running
+  unlocked prohibited); Q-B8 holder line accepted as diagnostic only.
+  Two stages fixed: (1) B4.1 timeouts + B4.2 breaker + B4.4 lock;
+  (2) B4.3 client ids + B4.5 log-only probe + appended `gateway.log`, at
+  least one inspected week later. Design approval only: no code, Ares
+  FROZEN. **Week target (issue 4 design reviewed) met.**
+
 ### [DATE TEMPLATE — Copy for new days]
 
 ### Mon DD, 2026 (Day)
