@@ -1,3 +1,6 @@
 candidates_screened:103
-signals_found:0
-signal_details:
+signals_found:1
+signal_details:KNTK | momentum_breakout | conf3 | uptrend
+  Price: $59.76 | RSI: 64.4 | Vol: 1.78x
+  Buy: $150 (2.5 shares)
+  SL: $55.67 | TP: $70.52 (+18%) | TS: 10%

@@ -17,23 +17,6 @@
     ]
   },
   {
-    "symbol": "SNY",
-    "strategy": "momentum_breakout",
-    "trigger": "breakout",
-    "regime": "uptrend",
-    "category": "momentum_candidate",
-    "confluence": 3,
-    "price_at_signal": 51.9,
-    "rsi_at_signal": 70.6,
-    "stdev_20": 0.0286,
-    "vol_ratio": 2.68,
-    "date_added": "2026-11-24",
-    "screens": [
-      "unusual_volume",
-      "big_movers_up"
-    ]
-  },
-  {
     "symbol": "ANF",
     "strategy": "momentum_breakout",
     "trigger": "breakout",
@@ -47,6 +30,22 @@
     "date_added": "2026-11-25",
     "screens": [
       "big_movers_up"
+    ]
+  },
+  {
+    "symbol": "KNTK",
+    "strategy": "momentum_breakout",
+    "trigger": "breakout",
+    "regime": "uptrend",
+    "category": "reversal_candidate",
+    "confluence": 3,
+    "price_at_signal": 59.76,
+    "rsi_at_signal": 64.4,
+    "stdev_20": 0.0342,
+    "vol_ratio": 1.78,
+    "date_added": "2026-11-27",
+    "screens": [
+      "big_movers_down"
     ]
   }
 ]
