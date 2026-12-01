@@ -15,5 +15,71 @@
       "unusual_volume",
       "big_movers_up"
     ]
+  },
+  {
+    "symbol": "AMPL",
+    "strategy": "momentum_breakout",
+    "trigger": "breakout",
+    "regime": "uptrend",
+    "category": "momentum_candidate",
+    "confluence": 3,
+    "price_at_signal": 19.41,
+    "rsi_at_signal": 65.0,
+    "stdev_20": 0.0376,
+    "vol_ratio": 2.08,
+    "date_added": "2026-12-01",
+    "screens": [
+      "unusual_volume",
+      "big_movers_up"
+    ]
+  },
+  {
+    "symbol": "LFTO",
+    "strategy": "momentum_breakout",
+    "trigger": "breakout",
+    "regime": "uptrend",
+    "category": "reversal_candidate",
+    "confluence": 3,
+    "price_at_signal": 23.97,
+    "rsi_at_signal": 63.3,
+    "stdev_20": 0.0801,
+    "vol_ratio": 2.67,
+    "date_added": "2026-12-01",
+    "screens": [
+      "unusual_volume",
+      "big_movers_down"
+    ]
+  },
+  {
+    "symbol": "MWH",
+    "strategy": "momentum_breakout",
+    "trigger": "breakout",
+    "regime": "uptrend",
+    "category": "volume_spike",
+    "confluence": 3,
+    "price_at_signal": 28.19,
+    "rsi_at_signal": 53.9,
+    "stdev_20": 0.0561,
+    "vol_ratio": 2.34,
+    "date_added": "2026-12-01",
+    "screens": [
+      "unusual_volume"
+    ]
+  },
+  {
+    "symbol": "ARXS",
+    "strategy": "momentum_breakout",
+    "trigger": "breakout",
+    "regime": "uptrend",
+    "category": "momentum_candidate",
+    "confluence": 3,
+    "price_at_signal": 55.19,
+    "rsi_at_signal": 55.3,
+    "stdev_20": 0.0338,
+    "vol_ratio": 1.71,
+    "date_added": "2026-12-01",
+    "screens": [
+      "big_movers_up"
+    ]
   }
 ]
