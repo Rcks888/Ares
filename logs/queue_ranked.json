@@ -1,5 +1,91 @@
 [
   {
+    "symbol": "AMPL",
+    "strategy": "momentum_breakout",
+    "trigger": "breakout",
+    "regime": "uptrend",
+    "category": "momentum_candidate",
+    "confluence": 3,
+    "price_at_signal": 19.41,
+    "rsi_at_signal": 65.0,
+    "stdev_20": 0.0376,
+    "vol_ratio": 2.08,
+    "date_added": "2026-12-01",
+    "screens": [
+      "unusual_volume",
+      "big_movers_up"
+    ],
+    "checked_at": "2026-12-02T13:30:51",
+    "drift_pct": -0.0,
+    "rsi": 50.0,
+    "ema20_ok": true,
+    "live_price": 19.41
+  },
+  {
+    "symbol": "LFTO",
+    "strategy": "momentum_breakout",
+    "trigger": "breakout",
+    "regime": "uptrend",
+    "category": "reversal_candidate",
+    "confluence": 3,
+    "price_at_signal": 23.97,
+    "rsi_at_signal": 63.3,
+    "stdev_20": 0.0801,
+    "vol_ratio": 2.67,
+    "date_added": "2026-12-01",
+    "screens": [
+      "unusual_volume",
+      "big_movers_down"
+    ],
+    "checked_at": "2026-12-02T13:30:51",
+    "drift_pct": -0.0,
+    "rsi": 50.0,
+    "ema20_ok": true,
+    "live_price": 23.97
+  },
+  {
+    "symbol": "MWH",
+    "strategy": "momentum_breakout",
+    "trigger": "breakout",
+    "regime": "uptrend",
+    "category": "volume_spike",
+    "confluence": 3,
+    "price_at_signal": 28.19,
+    "rsi_at_signal": 53.9,
+    "stdev_20": 0.0561,
+    "vol_ratio": 2.34,
+    "date_added": "2026-12-01",
+    "screens": [
+      "unusual_volume"
+    ],
+    "checked_at": "2026-12-02T13:30:51",
+    "drift_pct": 0.0,
+    "rsi": 50.0,
+    "ema20_ok": true,
+    "live_price": 28.19
+  },
+  {
+    "symbol": "ARXS",
+    "strategy": "momentum_breakout",
+    "trigger": "breakout",
+    "regime": "uptrend",
+    "category": "momentum_candidate",
+    "confluence": 3,
+    "price_at_signal": 55.19,
+    "rsi_at_signal": 55.3,
+    "stdev_20": 0.0338,
+    "vol_ratio": 1.71,
+    "date_added": "2026-12-01",
+    "screens": [
+      "big_movers_up"
+    ],
+    "checked_at": "2026-12-02T13:30:52",
+    "drift_pct": -0.0,
+    "rsi": 50.0,
+    "ema20_ok": true,
+    "live_price": 55.19
+  },
+  {
     "symbol": "LIND",
     "strategy": "momentum_breakout",
     "trigger": "breakout",
@@ -15,7 +101,7 @@
       "unusual_volume",
       "big_movers_up"
     ],
-    "checked_at": "2026-12-01T21:00:57",
+    "checked_at": "2026-12-02T13:30:51",
     "drift_pct": -0.57,
     "rsi": 50.0,
     "ema20_ok": true,

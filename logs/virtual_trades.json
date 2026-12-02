@@ -505,7 +505,7 @@
     "pnl_pct": null,
     "pnl_after_costs": null,
     "version": "3.0",
-    "holding_days": 71
+    "holding_days": 72
   },
   {
     "symbol": "WBD",
@@ -794,7 +794,7 @@
     "pnl_pct": null,
     "pnl_after_costs": null,
     "version": "3.0",
-    "holding_days": 63
+    "holding_days": 64
   },
   {
     "symbol": "TWST",
@@ -1610,7 +1610,7 @@
     "pnl_pct": null,
     "pnl_after_costs": null,
     "version": "3.0",
-    "holding_days": 34
+    "holding_days": 35
   },
   {
     "symbol": "RRC",
@@ -1677,7 +1677,7 @@
     },
     "shadow": {
       "active": true,
-      "days_tracked": 27,
+      "days_tracked": 28,
       "max_days": 30,
       "peak_after_exit": 54.01,
       "trough_after_exit": 47.67,
@@ -1685,7 +1685,7 @@
       "trough_date": "2026-11-23",
       "missed_upside_pct": 4.07,
       "avoided_downside_pct": 8.15,
-      "latest_price": 51.05
+      "latest_price": 51.6
     }
   },
   {
@@ -1706,8 +1706,8 @@
     "position_size": 149.0,
     "stop_loss": 35.08,
     "take_profit": 54.04,
-    "trailing_stop": 42.08,
-    "peak_price": 46.75,
+    "trailing_stop": 42.23,
+    "peak_price": 46.92,
     "rsi_at_entry": 80.4,
     "vol_at_entry": 1.6,
     "stdev_20": 0.117,
@@ -1734,7 +1734,7 @@
     "pnl_pct": null,
     "pnl_after_costs": null,
     "version": "3.0",
-    "holding_days": 33
+    "holding_days": 34
   },
   {
     "symbol": "TBBB",
@@ -1782,6 +1782,6 @@
     "pnl_pct": null,
     "pnl_after_costs": null,
     "version": "3.0",
-    "holding_days": 27
+    "holding_days": 28
   }
 ]
