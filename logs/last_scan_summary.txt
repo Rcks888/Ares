@@ -1,12 +1,3 @@
 candidates_screened:103
-signals_found:3
-signal_details:LFTO | momentum_breakout | conf3 | uptrend
-  Price: $26.21 | RSI: 67.8 | Vol: 3.95x
-  Buy: $150 (5.7 shares)
-  SL: $21.94 | TP: $30.93 (+18%) | TS: 10%|||MWH | momentum_breakout | conf3 | uptrend
-  Price: $31.59 | RSI: 60.2 | Vol: 2.07x
-  Buy: $150 (4.7 shares)
-  SL: $28.02 | TP: $37.28 (+18%) | TS: 10%|||LIND | momentum_breakout | conf3 | uptrend
-  Price: $40.36 | RSI: 65.3 | Vol: 1.59x
-  Buy: $150 (3.7 shares)
-  SL: $34.91 | TP: $47.62 (+18%) | TS: 10%
+signals_found:0
+signal_details:
