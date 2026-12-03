@@ -1,3 +1,15 @@
 candidates_screened:103
-signals_found:0
-signal_details:
+signals_found:4
+signal_details:BIIB | momentum_breakout | conf3 | uptrend
+  Price: $308.25 | RSI: 75.2 | Vol: 4.25x
+  Buy: $150 (0.5 shares)
+  SL: $279.58 | TP: $363.73 (+18%) | TS: 10%|||NTSK | momentum_breakout | conf3 | uptrend
+  Price: $37.03 | RSI: 77.5 | Vol: 3.45x
+  Buy: $150 (4.1 shares)
+  SL: $30.95 | TP: $43.70 (+18%) | TS: 10%|||LIND | momentum_breakout | conf3 | uptrend
+  Price: $40.39 | RSI: 65.4 | Vol: 2.32x
+  Buy: $150 (3.7 shares)
+  SL: $34.94 | TP: $47.66 (+18%) | TS: 10%|||VRNS | momentum_breakout | conf3 | uptrend
+  Price: $50.01 | RSI: 62.9 | Vol: 2.34x
+  Buy: $150 (3.0 shares)
+  SL: $49.51 | TP: $59.01 (+18%) | TS: 10%
