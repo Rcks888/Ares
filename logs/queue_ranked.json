@@ -15,11 +15,76 @@
       "unusual_volume",
       "big_movers_up"
     ],
-    "checked_at": "2026-12-03T21:00:50",
+    "checked_at": "2026-12-04T13:31:14",
     "drift_pct": -0.0,
     "rsi": 50.0,
     "ema20_ok": true,
     "live_price": 19.41
+  },
+  {
+    "symbol": "BIIB",
+    "strategy": "momentum_breakout",
+    "trigger": "breakout",
+    "regime": "uptrend",
+    "category": "momentum_candidate",
+    "confluence": 3,
+    "price_at_signal": 308.25,
+    "rsi_at_signal": 75.2,
+    "stdev_20": 0.0465,
+    "vol_ratio": 4.25,
+    "date_added": "2026-12-03",
+    "screens": [
+      "unusual_volume",
+      "big_movers_up"
+    ],
+    "checked_at": "2026-12-04T13:31:17",
+    "drift_pct": 0.0,
+    "rsi": 50.0,
+    "ema20_ok": true,
+    "live_price": 308.25
+  },
+  {
+    "symbol": "NTSK",
+    "strategy": "momentum_breakout",
+    "trigger": "breakout",
+    "regime": "uptrend",
+    "category": "momentum_candidate",
+    "confluence": 3,
+    "price_at_signal": 37.03,
+    "rsi_at_signal": 77.5,
+    "stdev_20": 0.0821,
+    "vol_ratio": 3.45,
+    "date_added": "2026-12-03",
+    "screens": [
+      "unusual_volume",
+      "big_movers_up"
+    ],
+    "checked_at": "2026-12-04T13:31:17",
+    "drift_pct": -0.0,
+    "rsi": 50.0,
+    "ema20_ok": true,
+    "live_price": 37.03
+  },
+  {
+    "symbol": "VRNS",
+    "strategy": "momentum_breakout",
+    "trigger": "breakout",
+    "regime": "uptrend",
+    "category": "volume_spike",
+    "confluence": 3,
+    "price_at_signal": 50.01,
+    "rsi_at_signal": 62.9,
+    "stdev_20": 0.005,
+    "vol_ratio": 2.34,
+    "date_added": "2026-12-03",
+    "screens": [
+      "unusual_volume"
+    ],
+    "checked_at": "2026-12-04T13:31:18",
+    "drift_pct": 0.02,
+    "rsi": 50.0,
+    "ema20_ok": true,
+    "live_price": 50.02
   },
   {
     "symbol": "MWH",
@@ -37,7 +102,7 @@
       "unusual_volume",
       "big_movers_up"
     ],
-    "checked_at": "2026-12-03T21:00:49",
+    "checked_at": "2026-12-04T13:31:15",
     "drift_pct": 0.06,
     "rsi": 50.0,
     "ema20_ok": true,
@@ -59,11 +124,11 @@
       "unusual_volume",
       "big_movers_up"
     ],
-    "checked_at": "2026-12-03T21:00:49",
-    "drift_pct": -0.49,
+    "checked_at": "2026-12-04T13:31:15",
+    "drift_pct": -0.44,
     "rsi": 50.0,
     "ema20_ok": true,
-    "live_price": 40.39
+    "live_price": 40.41
   },
   {
     "symbol": "LFTO",
@@ -81,7 +146,7 @@
       "unusual_volume",
       "big_movers_up"
     ],
-    "checked_at": "2026-12-03T21:00:49",
+    "checked_at": "2026-12-04T13:31:16",
     "drift_pct": -3.55,
     "rsi": 50.0,
     "ema20_ok": true,
