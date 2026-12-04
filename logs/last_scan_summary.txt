@@ -1,3 +1,9 @@
 candidates_screened:103
-signals_found:0
-signal_details:
+signals_found:2
+signal_details:ETON | momentum_breakout | conf3 | uptrend
+  Price: $72.19 | RSI: 66.0 | Vol: 1.82x
+  Buy: $150 (2.1 shares)
+  SL: $62.98 | TP: $85.18 (+18%) | TS: 10%|||PAYO | momentum_breakout | conf3 | uptrend
+  Price: $7.21 | RSI: 62.5 | Vol: 2.79x
+  Buy: $150 (20.8 shares)
+  SL: $7.17 | TP: $8.51 (+18%) | TS: 10%

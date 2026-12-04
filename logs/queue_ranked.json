@@ -1,47 +1,25 @@
 [
   {
-    "symbol": "AMPL",
+    "symbol": "MWH",
     "strategy": "momentum_breakout",
     "trigger": "breakout",
     "regime": "uptrend",
     "category": "momentum_candidate",
     "confluence": 3,
-    "price_at_signal": 19.41,
-    "rsi_at_signal": 65.0,
-    "stdev_20": 0.0376,
-    "vol_ratio": 2.08,
-    "date_added": "2026-12-01",
+    "price_at_signal": 31.59,
+    "rsi_at_signal": 60.2,
+    "stdev_20": 0.0565,
+    "vol_ratio": 2.07,
+    "date_added": "2026-12-02",
     "screens": [
       "unusual_volume",
       "big_movers_up"
     ],
-    "checked_at": "2026-12-04T13:31:14",
-    "drift_pct": -0.0,
+    "checked_at": "2026-12-04T21:00:55",
+    "drift_pct": -0.13,
     "rsi": 50.0,
     "ema20_ok": true,
-    "live_price": 19.41
-  },
-  {
-    "symbol": "BIIB",
-    "strategy": "momentum_breakout",
-    "trigger": "breakout",
-    "regime": "uptrend",
-    "category": "momentum_candidate",
-    "confluence": 3,
-    "price_at_signal": 308.25,
-    "rsi_at_signal": 75.2,
-    "stdev_20": 0.0465,
-    "vol_ratio": 4.25,
-    "date_added": "2026-12-03",
-    "screens": [
-      "unusual_volume",
-      "big_movers_up"
-    ],
-    "checked_at": "2026-12-04T13:31:17",
-    "drift_pct": 0.0,
-    "rsi": 50.0,
-    "ema20_ok": true,
-    "live_price": 308.25
+    "live_price": 31.55
   },
   {
     "symbol": "NTSK",
@@ -59,54 +37,11 @@
       "unusual_volume",
       "big_movers_up"
     ],
-    "checked_at": "2026-12-04T13:31:17",
-    "drift_pct": -0.0,
+    "checked_at": "2026-12-04T21:00:54",
+    "drift_pct": -0.32,
     "rsi": 50.0,
     "ema20_ok": true,
-    "live_price": 37.03
-  },
-  {
-    "symbol": "VRNS",
-    "strategy": "momentum_breakout",
-    "trigger": "breakout",
-    "regime": "uptrend",
-    "category": "volume_spike",
-    "confluence": 3,
-    "price_at_signal": 50.01,
-    "rsi_at_signal": 62.9,
-    "stdev_20": 0.005,
-    "vol_ratio": 2.34,
-    "date_added": "2026-12-03",
-    "screens": [
-      "unusual_volume"
-    ],
-    "checked_at": "2026-12-04T13:31:18",
-    "drift_pct": 0.02,
-    "rsi": 50.0,
-    "ema20_ok": true,
-    "live_price": 50.02
-  },
-  {
-    "symbol": "MWH",
-    "strategy": "momentum_breakout",
-    "trigger": "breakout",
-    "regime": "uptrend",
-    "category": "momentum_candidate",
-    "confluence": 3,
-    "price_at_signal": 31.59,
-    "rsi_at_signal": 60.2,
-    "stdev_20": 0.0565,
-    "vol_ratio": 2.07,
-    "date_added": "2026-12-02",
-    "screens": [
-      "unusual_volume",
-      "big_movers_up"
-    ],
-    "checked_at": "2026-12-04T13:31:15",
-    "drift_pct": 0.06,
-    "rsi": 50.0,
-    "ema20_ok": true,
-    "live_price": 31.61
+    "live_price": 36.91
   },
   {
     "symbol": "LIND",
@@ -124,32 +59,75 @@
       "unusual_volume",
       "big_movers_up"
     ],
-    "checked_at": "2026-12-04T13:31:15",
-    "drift_pct": -0.44,
+    "checked_at": "2026-12-04T21:00:55",
+    "drift_pct": -0.39,
     "rsi": 50.0,
     "ema20_ok": true,
-    "live_price": 40.41
+    "live_price": 40.43
   },
   {
-    "symbol": "LFTO",
+    "symbol": "VRNS",
+    "strategy": "momentum_breakout",
+    "trigger": "breakout",
+    "regime": "uptrend",
+    "category": "volume_spike",
+    "confluence": 3,
+    "price_at_signal": 50.01,
+    "rsi_at_signal": 62.9,
+    "stdev_20": 0.005,
+    "vol_ratio": 2.34,
+    "date_added": "2026-12-03",
+    "screens": [
+      "unusual_volume"
+    ],
+    "checked_at": "2026-12-04T21:00:54",
+    "drift_pct": -0.46,
+    "rsi": 50.0,
+    "ema20_ok": true,
+    "live_price": 49.78
+  },
+  {
+    "symbol": "AMPL",
     "strategy": "momentum_breakout",
     "trigger": "breakout",
     "regime": "uptrend",
     "category": "momentum_candidate",
     "confluence": 3,
-    "price_at_signal": 26.21,
-    "rsi_at_signal": 67.8,
-    "stdev_20": 0.0814,
-    "vol_ratio": 3.95,
-    "date_added": "2026-12-02",
+    "price_at_signal": 19.41,
+    "rsi_at_signal": 65.0,
+    "stdev_20": 0.0376,
+    "vol_ratio": 2.08,
+    "date_added": "2026-12-01",
     "screens": [
       "unusual_volume",
       "big_movers_up"
     ],
-    "checked_at": "2026-12-04T13:31:16",
-    "drift_pct": -3.55,
+    "checked_at": "2026-12-04T21:00:53",
+    "drift_pct": 0.62,
     "rsi": 50.0,
     "ema20_ok": true,
-    "live_price": 25.28
+    "live_price": 19.53
+  },
+  {
+    "symbol": "BIIB",
+    "strategy": "momentum_breakout",
+    "trigger": "breakout",
+    "regime": "uptrend",
+    "category": "momentum_candidate",
+    "confluence": 3,
+    "price_at_signal": 308.25,
+    "rsi_at_signal": 75.2,
+    "stdev_20": 0.0465,
+    "vol_ratio": 4.25,
+    "date_added": "2026-12-03",
+    "screens": [
+      "unusual_volume",
+      "big_movers_up"
+    ],
+    "checked_at": "2026-12-04T21:00:54",
+    "drift_pct": -2.18,
+    "rsi": 50.0,
+    "ema20_ok": true,
+    "live_price": 301.54
   }
 ]
