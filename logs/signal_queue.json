@@ -16,57 +16,6 @@
     ]
   },
   {
-    "symbol": "ETON",
-    "strategy": "momentum_breakout",
-    "trigger": "breakout",
-    "regime": "uptrend",
-    "category": "momentum_candidate",
-    "confluence": 3,
-    "price_at_signal": 72.19,
-    "rsi_at_signal": 66.0,
-    "stdev_20": 0.0638,
-    "vol_ratio": 1.82,
-    "date_added": "2026-12-04",
-    "screens": [
-      "unusual_volume",
-      "big_movers_up"
-    ]
-  },
-  {
-    "symbol": "MWH",
-    "strategy": "momentum_breakout",
-    "trigger": "breakout",
-    "regime": "uptrend",
-    "category": "momentum_candidate",
-    "confluence": 3,
-    "price_at_signal": 31.59,
-    "rsi_at_signal": 60.2,
-    "stdev_20": 0.0565,
-    "vol_ratio": 2.07,
-    "date_added": "2026-12-02",
-    "screens": [
-      "unusual_volume",
-      "big_movers_up"
-    ]
-  },
-  {
-    "symbol": "NTSK",
-    "strategy": "momentum_breakout",
-    "trigger": "breakout",
-    "regime": "uptrend",
-    "category": "momentum_candidate",
-    "confluence": 3,
-    "price_at_signal": 37.03,
-    "rsi_at_signal": 77.5,
-    "stdev_20": 0.0821,
-    "vol_ratio": 3.45,
-    "date_added": "2026-12-03",
-    "screens": [
-      "unusual_volume",
-      "big_movers_up"
-    ]
-  },
-  {
     "symbol": "VRNS",
     "strategy": "momentum_breakout",
     "trigger": "breakout",
@@ -97,6 +46,39 @@
     "screens": [
       "unusual_volume",
       "big_movers_up"
+    ]
+  },
+  {
+    "symbol": "PBLS",
+    "strategy": "momentum_breakout",
+    "trigger": "breakout",
+    "regime": "uptrend",
+    "category": "reversal_candidate",
+    "confluence": 3,
+    "price_at_signal": 36.54,
+    "rsi_at_signal": 65.6,
+    "stdev_20": 0.0607,
+    "vol_ratio": 4.99,
+    "date_added": "2026-12-07",
+    "screens": [
+      "unusual_volume",
+      "big_movers_down"
+    ]
+  },
+  {
+    "symbol": "LIND",
+    "strategy": "momentum_breakout",
+    "trigger": "breakout",
+    "regime": "uptrend",
+    "category": "volume_spike",
+    "confluence": 3,
+    "price_at_signal": 40.42,
+    "rsi_at_signal": 65.4,
+    "stdev_20": 0.0639,
+    "vol_ratio": 1.52,
+    "date_added": "2026-12-07",
+    "screens": [
+      "unusual_volume"
     ]
   }
 ]
