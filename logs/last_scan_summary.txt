@@ -1,3 +1,9 @@
-candidates_screened:98
-signals_found:0
-signal_details:
+candidates_screened:103
+signals_found:2
+signal_details:ARXS | momentum_breakout | conf3 | uptrend
+  Price: $53.64 | RSI: 50.8 | Vol: 3.29x
+  Buy: $150 (2.8 shares)
+  SL: $49.50 | TP: $63.30 (+18%) | TS: 10%|||NDAQ | momentum_breakout | conf3 | uptrend
+  Price: $116.02 | RSI: 71.5 | Vol: 1.99x
+  Buy: $150 (1.3 shares)
+  SL: $112.54 | TP: $136.90 (+18%) | TS: 10%
