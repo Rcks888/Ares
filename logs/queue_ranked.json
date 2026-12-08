@@ -1,5 +1,48 @@
 [
   {
+    "symbol": "LIND",
+    "strategy": "momentum_breakout",
+    "trigger": "breakout",
+    "regime": "uptrend",
+    "category": "volume_spike",
+    "confluence": 3,
+    "price_at_signal": 40.42,
+    "rsi_at_signal": 65.4,
+    "stdev_20": 0.0639,
+    "vol_ratio": 1.52,
+    "date_added": "2026-12-07",
+    "screens": [
+      "unusual_volume"
+    ],
+    "checked_at": "2026-12-08T13:30:54",
+    "drift_pct": 0.02,
+    "rsi": 50.0,
+    "ema20_ok": true,
+    "live_price": 40.43
+  },
+  {
+    "symbol": "PBLS",
+    "strategy": "momentum_breakout",
+    "trigger": "breakout",
+    "regime": "uptrend",
+    "category": "reversal_candidate",
+    "confluence": 3,
+    "price_at_signal": 36.54,
+    "rsi_at_signal": 65.6,
+    "stdev_20": 0.0607,
+    "vol_ratio": 4.99,
+    "date_added": "2026-12-07",
+    "screens": [
+      "unusual_volume",
+      "big_movers_down"
+    ],
+    "checked_at": "2026-12-08T13:30:54",
+    "drift_pct": 0.05,
+    "rsi": 50.0,
+    "ema20_ok": true,
+    "live_price": 36.56
+  },
+  {
     "symbol": "PAYO",
     "strategy": "momentum_breakout",
     "trigger": "breakout",
@@ -14,7 +57,7 @@
     "screens": [
       "unusual_volume"
     ],
-    "checked_at": "2026-12-07T21:00:57",
+    "checked_at": "2026-12-08T13:30:52",
     "drift_pct": -0.14,
     "rsi": 50.0,
     "ema20_ok": true,
@@ -35,7 +78,7 @@
     "screens": [
       "unusual_volume"
     ],
-    "checked_at": "2026-12-07T21:00:58",
+    "checked_at": "2026-12-08T13:30:53",
     "drift_pct": -0.46,
     "rsi": 50.0,
     "ema20_ok": true,
@@ -57,7 +100,7 @@
       "unusual_volume",
       "big_movers_up"
     ],
-    "checked_at": "2026-12-07T21:00:59",
+    "checked_at": "2026-12-08T13:30:54",
     "drift_pct": -4.3,
     "rsi": 50.0,
     "ema20_ok": true,
