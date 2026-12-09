@@ -32,33 +32,17 @@
     ]
   },
   {
-    "symbol": "VRNS",
-    "strategy": "momentum_breakout",
-    "trigger": "breakout",
-    "regime": "uptrend",
-    "category": "volume_spike",
-    "confluence": 3,
-    "price_at_signal": 50.01,
-    "rsi_at_signal": 62.9,
-    "stdev_20": 0.005,
-    "vol_ratio": 2.34,
-    "date_added": "2026-12-03",
-    "screens": [
-      "unusual_volume"
-    ]
-  },
-  {
-    "symbol": "BIIB",
+    "symbol": "NDAQ",
     "strategy": "momentum_breakout",
     "trigger": "breakout",
     "regime": "uptrend",
     "category": "momentum_candidate",
     "confluence": 3,
-    "price_at_signal": 308.25,
-    "rsi_at_signal": 75.2,
-    "stdev_20": 0.0465,
-    "vol_ratio": 4.25,
-    "date_added": "2026-12-03",
+    "price_at_signal": 116.02,
+    "rsi_at_signal": 71.5,
+    "stdev_20": 0.015,
+    "vol_ratio": 1.99,
+    "date_added": "2026-12-08",
     "screens": [
       "unusual_volume",
       "big_movers_up"
@@ -75,23 +59,6 @@
     "rsi_at_signal": 50.8,
     "stdev_20": 0.0386,
     "vol_ratio": 3.29,
-    "date_added": "2026-12-08",
-    "screens": [
-      "unusual_volume",
-      "big_movers_up"
-    ]
-  },
-  {
-    "symbol": "NDAQ",
-    "strategy": "momentum_breakout",
-    "trigger": "breakout",
-    "regime": "uptrend",
-    "category": "momentum_candidate",
-    "confluence": 3,
-    "price_at_signal": 116.02,
-    "rsi_at_signal": 71.5,
-    "stdev_20": 0.015,
-    "vol_ratio": 1.99,
     "date_added": "2026-12-08",
     "screens": [
       "unusual_volume",
