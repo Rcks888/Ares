@@ -1,3 +1,6 @@
-candidates_screened:89
-signals_found:0
-signal_details:
+candidates_screened:103
+signals_found:1
+signal_details:ARXS | momentum_breakout | conf3 | uptrend
+  Price: $52.99 | RSI: 54.0 | Vol: 7.41x
+  Buy: $150 (2.8 shares)
+  SL: $48.88 | TP: $62.53 (+18%) | TS: 10%
