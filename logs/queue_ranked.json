@@ -14,7 +14,7 @@
     "screens": [
       "unusual_volume"
     ],
-    "checked_at": "2026-12-09T21:00:50",
+    "checked_at": "2026-12-10T13:30:45",
     "drift_pct": -0.02,
     "rsi": 50.0,
     "ema20_ok": true,
@@ -36,32 +36,11 @@
       "unusual_volume",
       "big_movers_up"
     ],
-    "checked_at": "2026-12-09T21:00:51",
+    "checked_at": "2026-12-10T13:30:46",
     "drift_pct": -0.05,
     "rsi": 50.0,
     "ema20_ok": true,
     "live_price": 115.96
-  },
-  {
-    "symbol": "PAYO",
-    "strategy": "momentum_breakout",
-    "trigger": "breakout",
-    "regime": "uptrend",
-    "category": "volume_spike",
-    "confluence": 3,
-    "price_at_signal": 7.21,
-    "rsi_at_signal": 62.5,
-    "stdev_20": 0.0029,
-    "vol_ratio": 2.79,
-    "date_added": "2026-12-04",
-    "screens": [
-      "unusual_volume"
-    ],
-    "checked_at": "2026-12-09T21:00:50",
-    "drift_pct": -0.42,
-    "rsi": 50.0,
-    "ema20_ok": true,
-    "live_price": 7.18
   },
   {
     "symbol": "ARXS",
@@ -79,10 +58,10 @@
       "unusual_volume",
       "big_movers_up"
     ],
-    "checked_at": "2026-12-09T21:00:51",
-    "drift_pct": -1.21,
+    "checked_at": "2026-12-10T13:30:47",
+    "drift_pct": -1.14,
     "rsi": 50.0,
     "ema20_ok": true,
-    "live_price": 52.99
+    "live_price": 53.03
   }
 ]

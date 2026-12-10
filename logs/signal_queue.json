@@ -33,22 +33,6 @@
     ]
   },
   {
-    "symbol": "PAYO",
-    "strategy": "momentum_breakout",
-    "trigger": "breakout",
-    "regime": "uptrend",
-    "category": "volume_spike",
-    "confluence": 3,
-    "price_at_signal": 7.21,
-    "rsi_at_signal": 62.5,
-    "stdev_20": 0.0029,
-    "vol_ratio": 2.79,
-    "date_added": "2026-12-04",
-    "screens": [
-      "unusual_volume"
-    ]
-  },
-  {
     "symbol": "ARXS",
     "strategy": "momentum_breakout",
     "trigger": "breakout",
