@@ -505,7 +505,7 @@
     "pnl_pct": null,
     "pnl_after_costs": null,
     "version": "3.0",
-    "holding_days": 74
+    "holding_days": 80
   },
   {
     "symbol": "WBD",
@@ -783,18 +783,46 @@
     "fill_source": "scheduled",
     "fill_detect": "env",
     "fill_run_ts": "2026-09-29T13:30:54",
-    "status": "open",
-    "exit_date": null,
-    "exit_price": null,
-    "exit_reason": null,
-    "exit_slippage": null,
-    "exit_commission": null,
-    "total_commission": 1.0,
-    "pnl": null,
-    "pnl_pct": null,
-    "pnl_after_costs": null,
+    "status": "closed",
+    "exit_date": "2026-12-09",
+    "exit_price": 475.17,
+    "exit_reason": "trailing_stop",
+    "exit_slippage": 0.4756,
+    "exit_commission": 1.0,
+    "total_commission": 2.0,
+    "pnl": -5.07,
+    "pnl_pct": -3.44,
+    "pnl_after_costs": -7.07,
     "version": "3.0",
-    "holding_days": 66
+    "holding_days": 72,
+    "pnl_remaining": -5.07,
+    "post_mortem": {
+      "exit_reason": "trailing_stop",
+      "max_favorable_excursion_pct": 7.4,
+      "locked_pct": -3.44,
+      "gave_back_pct": 10.84,
+      "entry_quality_pct": 0.82,
+      "scaled_out_before_exit": false,
+      "holding_days": 72,
+      "rsi_at_entry": 28.1,
+      "regime_at_entry": "range",
+      "confluence": 3,
+      "verdict": "reversal",
+      "analysis": "Peaked +7.4%, exited at -3.44%. Gave back 10.84% from peak. Reversed before locking gains.",
+      "manual_note": ""
+    },
+    "shadow": {
+      "active": true,
+      "days_tracked": 1,
+      "max_days": 30,
+      "peak_after_exit": 490.1,
+      "trough_after_exit": 475.65,
+      "peak_date": "2026-12-09",
+      "trough_date": "2026-12-09",
+      "missed_upside_pct": 3.14,
+      "avoided_downside_pct": -0.1,
+      "latest_price": 490.1
+    }
   },
   {
     "symbol": "TWST",
@@ -1610,7 +1638,7 @@
     "pnl_pct": null,
     "pnl_after_costs": null,
     "version": "3.0",
-    "holding_days": 37
+    "holding_days": 43
   },
   {
     "symbol": "RRC",
@@ -1734,7 +1762,7 @@
     "pnl_pct": null,
     "pnl_after_costs": null,
     "version": "3.0",
-    "holding_days": 36
+    "holding_days": 42
   },
   {
     "symbol": "TBBB",
@@ -1782,6 +1810,6 @@
     "pnl_pct": null,
     "pnl_after_costs": null,
     "version": "3.0",
-    "holding_days": 30
+    "holding_days": 36
   }
 ]

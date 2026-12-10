@@ -1,18 +1,19 @@
 [
   {
-    "symbol": "LIND",
+    "symbol": "ARXS",
     "strategy": "momentum_breakout",
     "trigger": "breakout",
     "regime": "uptrend",
-    "category": "volume_spike",
+    "category": "momentum_candidate",
     "confluence": 3,
-    "price_at_signal": 40.42,
-    "rsi_at_signal": 65.4,
-    "stdev_20": 0.0639,
-    "vol_ratio": 1.52,
-    "date_added": "2026-12-07",
+    "price_at_signal": 53.64,
+    "rsi_at_signal": 50.8,
+    "stdev_20": 0.0386,
+    "vol_ratio": 3.29,
+    "date_added": "2026-12-08",
     "screens": [
-      "unusual_volume"
+      "unusual_volume",
+      "big_movers_up"
     ]
   },
   {
@@ -26,23 +27,6 @@
     "rsi_at_signal": 71.5,
     "stdev_20": 0.015,
     "vol_ratio": 1.99,
-    "date_added": "2026-12-08",
-    "screens": [
-      "unusual_volume",
-      "big_movers_up"
-    ]
-  },
-  {
-    "symbol": "ARXS",
-    "strategy": "momentum_breakout",
-    "trigger": "breakout",
-    "regime": "uptrend",
-    "category": "momentum_candidate",
-    "confluence": 3,
-    "price_at_signal": 53.64,
-    "rsi_at_signal": 50.8,
-    "stdev_20": 0.0386,
-    "vol_ratio": 3.29,
     "date_added": "2026-12-08",
     "screens": [
       "unusual_volume",
