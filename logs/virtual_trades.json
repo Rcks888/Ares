@@ -505,7 +505,7 @@
     "pnl_pct": null,
     "pnl_after_costs": null,
     "version": "3.0",
-    "holding_days": 80
+    "holding_days": 81
   },
   {
     "symbol": "WBD",
@@ -813,15 +813,15 @@
     },
     "shadow": {
       "active": true,
-      "days_tracked": 1,
+      "days_tracked": 2,
       "max_days": 30,
       "peak_after_exit": 490.1,
-      "trough_after_exit": 475.65,
+      "trough_after_exit": 475.03,
       "peak_date": "2026-12-09",
-      "trough_date": "2026-12-09",
+      "trough_date": "2026-12-10",
       "missed_upside_pct": 3.14,
-      "avoided_downside_pct": -0.1,
-      "latest_price": 490.1
+      "avoided_downside_pct": 0.03,
+      "latest_price": 475.03
     }
   },
   {
@@ -1638,7 +1638,7 @@
     "pnl_pct": null,
     "pnl_after_costs": null,
     "version": "3.0",
-    "holding_days": 43
+    "holding_days": 44
   },
   {
     "symbol": "RRC",
@@ -1762,7 +1762,7 @@
     "pnl_pct": null,
     "pnl_after_costs": null,
     "version": "3.0",
-    "holding_days": 42
+    "holding_days": 43
   },
   {
     "symbol": "TBBB",
@@ -1810,6 +1810,6 @@
     "pnl_pct": null,
     "pnl_after_costs": null,
     "version": "3.0",
-    "holding_days": 36
+    "holding_days": 37
   }
 ]
