@@ -5506,6 +5506,46 @@ Base `60702ba`. 4 cycles: `d4c0ea6` `6bca7cb` `349ba8b` `1723c3d`. Both tools
   (2) B4.3 client ids + B4.5 log-only probe + appended `gateway.log`, at
   least one inspected week later. Design approval only: no code, Ares
   FROZEN. **Week target (issue 4 design reviewed) met.**
+- **A4 open items closed (owner, VPS, counts only):**
+  - 24.239.153.156: the three key logins were Tue 24 Nov 01:35, 01:58 and
+    02:23 UTC (09:35–10:23 MYT, working hours, company network). Under
+    key-only only the owner's passphrase key is accepted: **owner**.
+  - `/root/.ssh/authorized_keys`: 3 lines, 1 matching `digitalocean|droplet`;
+    types: one `#` comment, one `ecdsa-sha2-nistp256`, one `ssh-ed25519`.
+    So the DigitalOcean Droplet Console key added on 23 Nov 07:11 UTC (with
+    its marker comment) is **still installed** a week later, next to the
+    owner's key. It is DigitalOcean's own console access (the provider
+    already controls the host). No change; recorded for the checkpoint.
+    Opening the Web Console again would add or refresh such a key.
+
+### 2026-12-14 (Mon) — back from holiday; catch-up inspection 30 Nov – 11 Dec; week target
+
+Owner on holiday from Fri 4 Dec: no checkpoint 4 Dec, no target for 7–11 Dec.
+Cycles ran unattended. Base `16ba047`; 40 cycle commits `6d6662e` … `052ef46`,
+4 per weekday, Mon 30 Nov – Fri 11 Dec.
+
+- **Admission tool:** PASS on 39; **INCONCLUSIVE** on cycle 12 (`0dd32a4`,
+  2 Dec 21:01): LFTO (+9.3%) and MWH (+12.1%) dropped on drift at 21:00:45
+  and re-queued at 21:01:23 in the same run (rule 8, as LFTO 17 Nov, BSP 24–26
+  Nov). Open episodes 0, unknown 0.
+- **Monitor tool:** 10/10 PASS. **Parity:** 99/99 MATCH, `would_change_action`
+  False. No `admission_health_v1.jsonl` lines. All 40 commits touch `logs/` only.
+- **AMP closed** by the 10 Dec 21:02 report (`20c8a70`): trailing stop $475.65,
+  live price $474.39, booked $475.17, −3.44%, pnl −$5.07, −$7.07 after costs.
+  `exit_date` recorded as 2026-12-09: the parity row's `bar_date` is the
+  cached 13:30 row's date (known issue 8; the 21:00 reports' bar dates are one
+  session old throughout 9–11 Dec). Clean sample 14 closed, W 3/14.
+- **LIND:** queued 30 Nov, expired 7 Dec (age), re-signalled 7 Dec, promoted
+  10 Dec 21:01, fill retry 11 Dec 13:30 (last bar 10 Dec ≠ today), filled
+  11 Dec 21:01 at $40.45 (SL $35.28, TP $47.73). Slots 5/5: TMO, SGRY, BRZE,
+  TBBB, LIND.
+- **Queue:** 20 drift drops/expiries over the fortnight; ends ARXS, NDAQ (2/10).
+- **Dashboards:** by owner's decision, no longer pasted. Inspection reads the
+  cycle commits; the owner reports only Telegram alerts or failure messages.
+- **Week 14–18 Dec target (agreed):** issue 4 stage 1 implementation (B4.1,
+  B4.2, B4.4 + offline tests) on `ops/issue4-stage1`; done when the
+  implementation review bundle is reviewed. No merge, deploy or stage 2;
+  deployment not before January (24 Dec early close, 25 Dec closed).
 
 ### [DATE TEMPLATE — Copy for new days]
 
