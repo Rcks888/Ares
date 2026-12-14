@@ -1,3 +1,9 @@
 candidates_screened:103
-signals_found:0
-signal_details:
+signals_found:2
+signal_details:BRVE | momentum_breakout | conf3 | uptrend
+  Price: $34.35 | RSI: 72.2 | Vol: 2.07x
+  Buy: $150 (4.4 shares)
+  SL: $29.77 | TP: $40.53 (+18%) | TS: 10%|||RYTM | momentum_breakout | conf3 | uptrend
+  Price: $127.75 | RSI: 71.2 | Vol: 2.86x
+  Buy: $150 (1.2 shares)
+  SL: $119.60 | TP: $150.75 (+18%) | TS: 10%

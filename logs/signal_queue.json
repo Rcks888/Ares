@@ -1,1 +1,35 @@
-[]
+[
+  {
+    "symbol": "BRVE",
+    "strategy": "momentum_breakout",
+    "trigger": "breakout",
+    "regime": "uptrend",
+    "category": "momentum_candidate",
+    "confluence": 3,
+    "price_at_signal": 34.35,
+    "rsi_at_signal": 72.2,
+    "stdev_20": 0.0666,
+    "vol_ratio": 2.07,
+    "date_added": "2026-12-14",
+    "screens": [
+      "unusual_volume",
+      "big_movers_up"
+    ]
+  },
+  {
+    "symbol": "RYTM",
+    "strategy": "momentum_breakout",
+    "trigger": "breakout",
+    "regime": "uptrend",
+    "category": "volume_spike",
+    "confluence": 3,
+    "price_at_signal": 127.75,
+    "rsi_at_signal": 71.2,
+    "stdev_20": 0.0319,
+    "vol_ratio": 2.86,
+    "date_added": "2026-12-14",
+    "screens": [
+      "unusual_volume"
+    ]
+  }
+]
