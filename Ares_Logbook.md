@@ -5547,6 +5547,47 @@ Cycles ran unattended. Base `16ba047`; 40 cycle commits `6d6662e` … `052ef46`,
   implementation review bundle is reviewed. No merge, deploy or stage 2;
   deployment not before January (24 Dec early close, 25 Dec closed).
 
+### 2026-12-14 (Mon) — issue 4 stage 1 implementation, reviews rounds 1 and 2
+
+Separate checkout `~/Olympus/Ares_i4s1`, branch `ops/issue4-stage1` from
+`main` `9af665f`. Only `engine/data_feed.py`, `run_ares.sh`,
+`run_monitor.sh` and two new test files change.
+
+- **`ef257a7` (round 1 candidate):** B4.1 `RequestTimeout = 20` after connect
+  and `reqHistoricalData(timeout=20)`; a timeout writes one
+  `[ares data_feed] … IB timeout: <sym> <qualify|history> after 20 s` line,
+  drops the session, returns `None`. B4.2 breaker opens after 2 consecutive
+  timeouts or connect failures. B4.4 `flock` on `/root/ares/ares_run.lock`
+  held for the whole script, holder file `/root/ares/ares_run.holder`;
+  monitor skips at once, report waits ≤900 s then skips + alert.
+  `tests/run_data_feed_timeout_controls.py` 16/16 (fake ib_insync),
+  `tests/run_launcher_lock_controls.py` 12/12 (dry-run launchers, real
+  `flock`), full run 40/40.
+- **VPS E3 (owner):** history's own timeout cancels and returns `[]` (no
+  exception); blocking calls go through `util.run(timeout=RequestTimeout)`;
+  `/usr/bin/flock` present.
+- **Round 1: CHANGES REQUIRED.** One blocker: timeout recovery did not
+  reliably abandon the session (`disconnect_ib()` closes only when
+  `isConnected()`). Accepted: B4.1 config, B4.2, B4.4, Q-I1 (quick empty
+  answer not a timeout), Q-I2 (other errors not counted), Q-I3 (a) keep the
+  inherited lock fd 9 (a detached `git gc` fails closed).
+- **VPS E4 (owner):** `IB.isConnected()` = `client._apiReady`;
+  `IB.disconnect()` returns early unless `client.connState == CONNECTED`;
+  `Client.disconnect()` sets DISCONNECTED, then closes the socket.
+- **`1bdd65e` (fix):** `_ib_abandon()` drops the reference first, calls
+  `IB.disconnect()` unconditionally, closes `ib.client` directly only if not
+  yet DISCONNECTED; each close contained and logged; a surviving session
+  makes the reconnect collide (Error 326), counted by the breaker. Controls
+  25/25 (new c08, c08a, c08b, c08c; 5 new mutants); the v1 file fails
+  exactly c08–c08c.
+- **Round 2: APPROVED at `1bdd65e`.** Q-I4 conditional socket close
+  accepted. Reviewer's qualification: the bundled 40/40 log was taken before
+  the commit. Re-run on the clean `1bdd65e`: 40/40, 0 uncommitted
+  (`docs/EVIDENCE_issue4_stage1_checks_1bdd65e.txt`).
+- **Week target met.** Not merged, not pushed, not deployed; VPS unchanged.
+  Next reviewed target: stage 1 deployment (merge, VPS pull, pre/post
+  inspection, rollback), not before January.
+
 ### [DATE TEMPLATE — Copy for new days]
 
 ### Mon DD, 2026 (Day)

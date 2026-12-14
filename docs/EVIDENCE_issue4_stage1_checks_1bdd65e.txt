@@ -1,0 +1,298 @@
+ops/issue4-stage1 @ 1bdd65e, worktree: 0 uncommitted (run after commit)
+repo     : /home/ricksonkang/Olympus/Ares_i4s1
+branch   : ops/issue4-stage1
+commit   : 1bdd65e47119398498f5da3fd491c3267a81cab0
+uncommitted paths: 0
+python   : /usr/bin/python3 Python 3.12.3
+venv     : none
+started  : 2026-12-14T08:56:22Z
+
+===== [1] python3 tools/verify_call_inventory.py
+    accepted : subprocess.run(['git', '-C', str(root), 'rev-parse', '--short', 'HEAD'], capture_output=True, text=True, timeout=10)   [engine/parity_hook.py <module>/def _lineage()] 1x
+    accepted : getattr(tracker, '_LAST_EVAL', None)   [engine/parity_hook.py <module>/def _packets()] 1x
+    accepted : getattr(tracker, '_LAST_EVAL', None)   [engine/parity_hook.py <module>/def _results()] 1x
+  RESULT : call-site inventory matches the registered table
+----- [1] exit 0
+
+===== [2] python3 tests/run_call_inventory_controls.py
+  PASS  mutant_06_reflective_builtins
+  PASS  mutant_07_dynamic_occurrence_count
+
+  35/35 call-site inventory checks passed (28 controls, 7 verifier mutants)
+----- [2] exit 0
+
+===== [3] python3 tools/verify_statement_whitelist.py
+  monitor_trades.py: 10 additions, 0 deletions vs tests/fixtures/monitor_trades_preadmission.py
+    forms    : entry-point flush wrapper 1, module addition 3, reset 2, store assignment 4
+  infrastructure : 15 found, 15 registered
+  RESULT : every admission addition matches a permitted form
+----- [3] exit 0
+
+===== [4] python3 tests/run_statement_whitelist_controls.py
+  PASS  mutant_15_infrastructure_registration
+  PASS  mutant_16_local_shadowing_of_builtin_reads
+
+  51/51 statement whitelist checks passed (35 controls, 16 verifier mutants)
+----- [4] exit 0
+
+===== [5] python3 tools/verify_writer_inventory.py
+    flow     : save_trades(trades)   [engine/tracker.py <module>/def check_open_trades()] <- load load_trades
+    flow     : save_trades(trades)   [engine/tracker.py <module>/def check_shadow_trades()] <- load load_trades
+    flow     : save_trades(trades)   [monitor_trades.py <module>/def monitor()] <- load load_trades
+  RESULT : writer inventory, save functions and save data flow match the registered tables
+----- [5] exit 0
+
+===== [6] python3 tests/run_writer_inventory_controls.py
+  PASS  mutant_11_state_open_policy
+  PASS  mutant_12_module_alias_resolution
+
+  41/41 writer inventory checks passed (29 controls, 12 verifier mutants)
+----- [6] exit 0
+
+===== [7] python3 tests/run_persistence_controls.py
+  PASS  stub 1 (always-consistent module) fails the suite: 21/49 persistence checks passed (49 controls)
+  PASS  stub 2 (always-FAIL module) fails the suite: 6/49 persistence checks passed (49 controls)
+
+  61/61 persistence checks passed (49 controls, 10 module mutants, 2 stub modules)
+----- [7] exit 0
+
+===== [8] python3 tools/verify_recorder_isolation.py --registry admission_registration_tracker tests/fixtures/tracker_preadmission.py engine/tracker.py
+    accepted : adm['pending_save_completed'] = True   [<module>/def open_trade(signal, from_queue=False)]
+    accepted : adm['t_return'] = _time.time()   [<module>/def open_trade(signal, from_queue=False)]
+    accepted : adm['returned'] = 'pending'   [<module>/def open_trade(signal, from_queue=False)]
+  RESULT : only registered observation additions found; all other logic aligned identically (142 accepted = 142 additions + 0 registered replacement)
+----- [8] exit 0
+
+===== [9] python3 tools/verify_recorder_isolation.py --registry admission_registration_daily_report tests/fixtures/daily_report_preadmission.py daily_report.py
+    accepted : _ADMISSION_EVAL['report_completed'] = True   [<module>/def generate_report()]
+    accepted : try:   [<module>/if __name__ == '__main__']
+    accepted : replaced: generate_report()   [<module>/if __name__ == '__main__']
+  RESULT : only registered observation additions found; all other logic aligned identically (20 accepted = 19 additions + 1 registered replacement)
+----- [9] exit 0
+
+===== [10] python3 tools/verify_recorder_isolation.py tests/fixtures/monitor_trades_preactivation.py monitor_trades.py
+    accepted : _ADMISSION_EVAL['promotion_expected'] = True   [<module>/def monitor()/if updated]
+    accepted : _ADMISSION_EVAL['monitor_completed'] = True   [<module>/def monitor()]
+    accepted : replaced: monitor()   [<module>/if __name__ == '__main__']
+  RESULT : only registered observation additions found; all other logic aligned identically (55 accepted = 54 additions + 1 registered replacement)
+----- [10] exit 0
+
+===== [11] python3 tests/run_verifier_negative_controls.py
+  PASS  control_24_report_handler_binding_name_change_is_rejected
+  PASS  control_25_header_field_outside_signature_is_rejected
+
+  25/25 verifier negative controls passed
+----- [11] exit 0
+
+===== [12] python3 tests/run_a2_classification_controls.py
+  PASS  control_10_bar_before_event_session_is_unknown_plus_violation
+  PASS  control_11_values_are_three_valued_and_violations_only_on_d4
+
+  11/11 A2 classification controls passed
+----- [12] exit 0
+
+===== [13] python3 tests/run_report_entrypoint_controls.py
+  PASS  control_76_tracker_without_store_reports_health_and_trades_on passes on mutant (expected pass)
+  PASS  control_77_observer_write_failure_reports_health passes on mutant (expected pass)
+
+  16/16 report entrypoint checks passed
+----- [13] exit 0
+
+===== [14] python3 tests/run_monitor_admission_entrypoint_controls.py
+  PASS  control_89_keyboardinterrupt_in_monitor_flush fails on mutant (expected fail)
+  PASS  control_90_real_observer_pairing_and_read_only_peer passes on mutant (expected pass)
+
+  34/34 monitor admission entrypoint checks passed
+----- [14] exit 0
+
+===== [15] python3 tests/run_admission_capture_controls.py
+  PASS  mutant admission_observer.py `complete = call_returned(rec) and not missing and not violations` -> k01_real_records_carry_every_required_field, k02_each_required_field_ablated_is_named_missing, k04_reviewer_probe_returned_pending_without_brackets fail
+  PASS  mutant admission_observer.py `violations.append(f"{f}_not_completed_at_return")` -> k03_save_not_completed_on_returned_call_is_a_violation fail
+
+  55/55 admission capture checks passed
+----- [15] exit 0
+
+===== [16] python3 tests/run_admission_isolation_smoke.py
+        expiry removals: [[{'action': 'expired', 'event_write': 'written', 'symbol': 'III'}]]
+  PASS  III expired
+
+  ALL PASS (indicators: real)
+----- [16] exit 0
+
+===== [17] env ARES_SMOKE_STUB_INDICATORS=1 python3 tests/run_admission_isolation_smoke.py
+        expiry removals: [[{'action': 'expired', 'event_write': 'written', 'symbol': 'III'}]]
+  PASS  III expired
+
+  ALL PASS (indicators: stubbed)
+----- [17] exit 0
+
+===== [18] python3 tests/run_report_e2e_smoke.py
+  PASS  every record complete, no missing field
+  PASS  heartbeat records_incomplete 0
+
+  ALL PASS
+----- [18] exit 0
+
+===== [19] python3 tests/run_admission_parity_rehearsal.py
+PASS  n04_admission_names_parity -> r04_admission_files_separate
+PASS  n05_parity_heartbeat_missing -> r01_parity_ran_in_both
+
+10/10 parity rehearsal checks passed
+----- [19] exit 0
+
+===== [20] python3 tests/run_monitor_observer_controls.py
+  PASS  control_43_invocation_store_is_fully_reset                invocation-owned metadata surviving into a later cycle, so a fresh token publishes a stale population and configuration
+  PASS  control_44_params_snapshot_is_a_copy                      the recorded configuration snapshot being a live reference, so a later mutation rewrites what was supposedly recorded earlier
+
+  44/44 controls passed
+----- [20] exit 0
+
+===== [21] python3 tests/run_entrypoint_containment_controls.py
+  PASS  control_62_failure_after_save_does_not_retract_it              a failure AFTER a successful save retracting the save, which would report an exit as unpersisted when it is already on disk
+  PASS  control_57_production_logs_are_untouched                       tests writing into the production logs directory, which would corrupt the very evidence under review
+
+  13/13 containment controls passed
+----- [21] exit 0
+
+===== [22] python3 tests/run_inspection_controls.py
+  PASS  control_29_non_finite_rejected                  [v5 finding 2] non-finite numbers in evidence: written by the real recorder, injected as JSON tokens, or passed to the validator directly
+  PASS  control_30_manifest_path_set_enforced           [v6 finding] manifests that fingerprint none of the implementation: every manifest holds only an unrelated file with its correct md5
+
+  31/31 inspection controls passed
+----- [22] exit 0
+
+===== [23] python3 tests/run_admission_inspection_controls.py
+ok    mutant 32 (a demotion leaves the episode open) fails z05_demotion_repromotion_new_episode
+ok    stub (always-PASS tool) makes the suite fail
+ok    stub (always-FAIL tool) makes the suite fail
+  83/83 admission inspection checks passed (49 controls, 32 tool mutants, 2 stub tools)
+----- [23] exit 0
+
+===== [24] python3 tests/test_blast_radius.py
+  pass  detected unauthorized: __import__
+
+26 assertions
+ALL PASS
+----- [24] exit 0
+
+===== skipped tests/test_monitor_observer.py: no __main__ (pytest-style; not a plain script)
+
+===== [25] python3 tests/test_output_path.py
+  pass  SUITE GUARD: production parity file unchanged by this suite
+
+38 assertions
+ALL PASS
+----- [25] exit 0
+
+===== [26] python3 tests/test_parity_compare.py
+  pass  engine/__init__.py auto-imports neither
+  pass  parity_compare performs no I/O
+
+ALL PASS
+----- [26] exit 0
+
+===== [27] python3 tests/test_parity_eval.py
+  pass  original_shares defaults to shares
+
+63 assertions
+ALL PASS
+----- [27] exit 0
+
+===== [28] python3 tests/test_parity_freshness.py
+  pass  SUITE GUARD: pps.ROOT restored after monkeypatching
+
+103 assertions
+ALL PASS
+----- [28] exit 0
+
+===== [29] python3 tests/test_parity_hook.py
+  pass  no eager params call in the bridge body
+
+66 assertions
+ALL PASS
+----- [29] exit 0
+
+===== [30] python3 tests/test_parity_output_gate.py
+  pass  wrong schema_version -> SCHEMA_DRIFT
+
+129 assertions
+ALL PASS
+----- [30] exit 0
+
+===== [31] python3 tests/test_parity_runner.py
+  pass  every test_* function is registered in main()
+  pass  main() registers nothing that does not exist
+
+ALL PASS
+----- [31] exit 0
+
+===== [32] python3 tests/test_phase05_capture.py
+  pass  only check_open_trades touches the store
+
+83 assertions
+ALL PASS
+----- [32] exit 0
+
+===== [33] python3 tests/test_phase05_integrity.py
+  pass  drift: would_change_action is None, not False
+
+76 assertions
+ALL PASS
+----- [33] exit 0
+
+===== [34] python3 tests/test_phase05_live_path.py
+  pass  the inline gate is strategy-agnostic at this point
+
+640 assertions
+ALL PASS
+----- [34] exit 0
+
+===== [35] python3 tests/test_phase05_network.py
+  pass  parity_compare: BarStale is absent from the AST
+
+89 assertions
+ALL PASS
+----- [35] exit 0
+
+===== [36] python3 tests/test_phase5_gates.py
+  pass  and therefore still blocks
+
+112 assertions
+ALL PASS
+----- [36] exit 0
+
+===== skipped tests/test_screener.py: no __main__ (pytest-style; not a plain script)
+
+===== [37] python3 tests/test_tracker_compat.py
+  pass  tracker.py still does not import exit_policy
+  pass  engine/__init__.py does not auto-import it
+
+ALL PASS
+----- [37] exit 0
+
+===== [38] python3 tests/test_tracker_diff.py
+  pass  the offending key is named
+
+102 assertions
+ALL PASS
+----- [38] exit 0
+
+===== [39] python3 tests/test_vps_verify_failure_modes.py
+  pass  flagged as a DIFF on the git-content hash
+
+132 assertions
+ALL PASS
+----- [39] exit 0
+
+===== [40] python3 tests/tracker_diff.py
++            }
+ 
+             # Scale-out: sell 50% at TP, let rest ride
+             if scale_out_enabled and not trade.get('scaled_out', False):
+----- [40] exit 0
+
+uncommitted paths after: 0
+finished : 2026-12-14T08:58:52Z
+commands : 40, failed: 0
+RESULT: ALL EXIT 0
+exit 0
