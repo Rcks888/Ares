@@ -16,23 +16,6 @@
     ]
   },
   {
-    "symbol": "BRVE",
-    "strategy": "momentum_breakout",
-    "trigger": "breakout",
-    "regime": "uptrend",
-    "category": "momentum_candidate",
-    "confluence": 3,
-    "price_at_signal": 34.35,
-    "rsi_at_signal": 72.2,
-    "stdev_20": 0.0666,
-    "vol_ratio": 2.07,
-    "date_added": "2026-12-14",
-    "screens": [
-      "unusual_volume",
-      "big_movers_up"
-    ]
-  },
-  {
     "symbol": "MET",
     "strategy": "mean_reversion",
     "trigger": "oversold+volume+sma_support",
@@ -46,6 +29,23 @@
     "date_added": "2026-12-14",
     "screens": [
       "oversold_bounce"
+    ]
+  },
+  {
+    "symbol": "AAP",
+    "strategy": "mean_reversion",
+    "trigger": "oversold+sma_support",
+    "regime": "range",
+    "category": "reversal_candidate",
+    "confluence": 2,
+    "price_at_signal": 35.99,
+    "rsi_at_signal": 28.9,
+    "stdev_20": 0.0302,
+    "vol_ratio": 0.87,
+    "date_added": "2026-12-15",
+    "screens": [
+      "oversold_bounce",
+      "big_movers_down"
     ]
   }
 ]

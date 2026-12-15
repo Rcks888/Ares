@@ -816,12 +816,12 @@
       "days_tracked": 6,
       "max_days": 30,
       "peak_after_exit": 490.1,
-      "trough_after_exit": 463.87,
+      "trough_after_exit": 455.37,
       "peak_date": "2026-12-09",
-      "trough_date": "2026-12-14",
+      "trough_date": "2026-12-15",
       "missed_upside_pct": 3.14,
-      "avoided_downside_pct": 2.38,
-      "latest_price": 463.87
+      "avoided_downside_pct": 4.17,
+      "latest_price": 455.37
     }
   },
   {
