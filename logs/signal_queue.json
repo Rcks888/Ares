@@ -1,5 +1,21 @@
 [
   {
+    "symbol": "RYTM",
+    "strategy": "momentum_breakout",
+    "trigger": "breakout",
+    "regime": "uptrend",
+    "category": "volume_spike",
+    "confluence": 3,
+    "price_at_signal": 127.75,
+    "rsi_at_signal": 71.2,
+    "stdev_20": 0.0319,
+    "vol_ratio": 2.86,
+    "date_added": "2026-12-14",
+    "screens": [
+      "unusual_volume"
+    ]
+  },
+  {
     "symbol": "BRVE",
     "strategy": "momentum_breakout",
     "trigger": "breakout",
@@ -17,19 +33,19 @@
     ]
   },
   {
-    "symbol": "RYTM",
-    "strategy": "momentum_breakout",
-    "trigger": "breakout",
-    "regime": "uptrend",
-    "category": "volume_spike",
+    "symbol": "MET",
+    "strategy": "mean_reversion",
+    "trigger": "oversold+volume+sma_support",
+    "regime": "range",
+    "category": "reversal_candidate",
     "confluence": 3,
-    "price_at_signal": 127.75,
-    "rsi_at_signal": 71.2,
-    "stdev_20": 0.0319,
-    "vol_ratio": 2.86,
+    "price_at_signal": 88.03,
+    "rsi_at_signal": 29.9,
+    "stdev_20": 0.0211,
+    "vol_ratio": 1.76,
     "date_added": "2026-12-14",
     "screens": [
-      "unusual_volume"
+      "oversold_bounce"
     ]
   }
 ]
