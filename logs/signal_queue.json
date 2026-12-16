@@ -47,5 +47,38 @@
       "oversold_bounce",
       "big_movers_down"
     ]
+  },
+  {
+    "symbol": "PFE",
+    "strategy": "mean_reversion",
+    "trigger": "oversold+sma_support",
+    "regime": "range",
+    "category": "reversal_candidate",
+    "confluence": 2,
+    "price_at_signal": 25.51,
+    "rsi_at_signal": 29.8,
+    "stdev_20": 0.0188,
+    "vol_ratio": 1.49,
+    "date_added": "2026-12-16",
+    "screens": [
+      "oversold_bounce",
+      "big_movers_down"
+    ]
+  },
+  {
+    "symbol": "AFL",
+    "strategy": "mean_reversion",
+    "trigger": "oversold+sma_support",
+    "regime": "range",
+    "category": "reversal_candidate",
+    "confluence": 2,
+    "price_at_signal": 112.44,
+    "rsi_at_signal": 30.0,
+    "stdev_20": 0.0146,
+    "vol_ratio": 1.0,
+    "date_added": "2026-12-16",
+    "screens": [
+      "oversold_bounce"
+    ]
   }
 ]
