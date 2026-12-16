@@ -1,6 +1,6 @@
 candidates_screened:103
 signals_found:1
 signal_details:AAP | mean_reversion | conf2 | range
-  Price: $35.99 | RSI: 28.9 | Vol: 0.87x
+  Price: $36.00 | RSI: 29.0 | Vol: 1.07x
   Buy: $150 (4.2 shares)
-  SL: $33.82 | TP: $39.59 (+10%) | TS: 10%
+  SL: $33.83 | TP: $39.60 (+10%) | TS: 10%
