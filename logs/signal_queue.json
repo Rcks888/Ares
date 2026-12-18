@@ -1,5 +1,22 @@
 [
   {
+    "symbol": "FRVO",
+    "strategy": "momentum_breakout",
+    "trigger": "breakout",
+    "regime": "uptrend",
+    "category": "momentum_candidate",
+    "confluence": 3,
+    "price_at_signal": 18.08,
+    "rsi_at_signal": 69.3,
+    "stdev_20": 0.0898,
+    "vol_ratio": 2.1,
+    "date_added": "2026-12-17",
+    "screens": [
+      "unusual_volume",
+      "big_movers_up"
+    ]
+  },
+  {
     "symbol": "RYTM",
     "strategy": "momentum_breakout",
     "trigger": "breakout",
@@ -16,6 +33,23 @@
     ]
   },
   {
+    "symbol": "MRP",
+    "strategy": "mean_reversion",
+    "trigger": "oversold+volume+sma_support",
+    "regime": "range",
+    "category": "reversal_candidate",
+    "confluence": 3,
+    "price_at_signal": 22.17,
+    "rsi_at_signal": 29.6,
+    "stdev_20": 0.0184,
+    "vol_ratio": 3.02,
+    "date_added": "2026-12-17",
+    "screens": [
+      "unusual_volume",
+      "oversold_bounce"
+    ]
+  },
+  {
     "symbol": "MET",
     "strategy": "mean_reversion",
     "trigger": "oversold+volume+sma_support",
@@ -27,6 +61,22 @@
     "stdev_20": 0.0211,
     "vol_ratio": 1.76,
     "date_added": "2026-12-14",
+    "screens": [
+      "oversold_bounce"
+    ]
+  },
+  {
+    "symbol": "SWX",
+    "strategy": "mean_reversion",
+    "trigger": "oversold+sma_support",
+    "regime": "range",
+    "category": "reversal_candidate",
+    "confluence": 2,
+    "price_at_signal": 81.37,
+    "rsi_at_signal": 29.9,
+    "stdev_20": 0.0129,
+    "vol_ratio": 0.5,
+    "date_added": "2026-12-17",
     "screens": [
       "oversold_bounce"
     ]
@@ -79,56 +129,6 @@
     "screens": [
       "oversold_bounce",
       "big_movers_down"
-    ]
-  },
-  {
-    "symbol": "FRVO",
-    "strategy": "momentum_breakout",
-    "trigger": "breakout",
-    "regime": "uptrend",
-    "category": "momentum_candidate",
-    "confluence": 3,
-    "price_at_signal": 18.08,
-    "rsi_at_signal": 69.3,
-    "stdev_20": 0.0898,
-    "vol_ratio": 2.1,
-    "date_added": "2026-12-17",
-    "screens": [
-      "unusual_volume",
-      "big_movers_up"
-    ]
-  },
-  {
-    "symbol": "MRP",
-    "strategy": "mean_reversion",
-    "trigger": "oversold+volume+sma_support",
-    "regime": "range",
-    "category": "reversal_candidate",
-    "confluence": 3,
-    "price_at_signal": 22.17,
-    "rsi_at_signal": 29.6,
-    "stdev_20": 0.0184,
-    "vol_ratio": 3.02,
-    "date_added": "2026-12-17",
-    "screens": [
-      "unusual_volume",
-      "oversold_bounce"
-    ]
-  },
-  {
-    "symbol": "SWX",
-    "strategy": "mean_reversion",
-    "trigger": "oversold+sma_support",
-    "regime": "range",
-    "category": "reversal_candidate",
-    "confluence": 2,
-    "price_at_signal": 81.37,
-    "rsi_at_signal": 29.9,
-    "stdev_20": 0.0129,
-    "vol_ratio": 0.5,
-    "date_added": "2026-12-17",
-    "screens": [
-      "oversold_bounce"
     ]
   }
 ]

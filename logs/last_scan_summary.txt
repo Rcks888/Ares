@@ -1,12 +1,9 @@
 candidates_screened:103
-signals_found:3
-signal_details:FRVO | momentum_breakout | conf3 | uptrend
-  Price: $18.08 | RSI: 69.3 | Vol: 2.1x
-  Buy: $150 (8.3 shares)
-  SL: $14.83 | TP: $21.33 (+18%) | TS: 10%|||MRP | mean_reversion | conf3 | range
-  Price: $22.17 | RSI: 29.6 | Vol: 3.02x
+signals_found:2
+signal_details:MRP | mean_reversion | conf3 | range
+  Price: $22.18 | RSI: 29.6 | Vol: 3.24x
   Buy: $150 (6.8 shares)
-  SL: $21.35 | TP: $24.39 (+10%) | TS: 10%|||SWX | mean_reversion | conf2 | range
-  Price: $81.37 | RSI: 29.9 | Vol: 0.5x
+  SL: $21.36 | TP: $24.40 (+10%) | TS: 10%|||SWX | mean_reversion | conf2 | range
+  Price: $81.34 | RSI: 30.0 | Vol: 0.79x
   Buy: $150 (1.8 shares)
-  SL: $79.27 | TP: $89.51 (+10%) | TS: 10%
+  SL: $79.24 | TP: $89.47 (+10%) | TS: 10%
