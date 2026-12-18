@@ -1,22 +1,5 @@
 [
   {
-    "symbol": "FRVO",
-    "strategy": "momentum_breakout",
-    "trigger": "breakout",
-    "regime": "uptrend",
-    "category": "momentum_candidate",
-    "confluence": 3,
-    "price_at_signal": 18.08,
-    "rsi_at_signal": 69.3,
-    "stdev_20": 0.0898,
-    "vol_ratio": 2.1,
-    "date_added": "2026-12-17",
-    "screens": [
-      "unusual_volume",
-      "big_movers_up"
-    ]
-  },
-  {
     "symbol": "RYTM",
     "strategy": "momentum_breakout",
     "trigger": "breakout",
@@ -63,6 +46,23 @@
     "date_added": "2026-12-14",
     "screens": [
       "oversold_bounce"
+    ]
+  },
+  {
+    "symbol": "FRVO",
+    "strategy": "momentum_breakout",
+    "trigger": "breakout",
+    "regime": "uptrend",
+    "category": "momentum_candidate",
+    "confluence": 3,
+    "price_at_signal": 18.08,
+    "rsi_at_signal": 69.3,
+    "stdev_20": 0.0898,
+    "vol_ratio": 2.1,
+    "date_added": "2026-12-17",
+    "screens": [
+      "unusual_volume",
+      "big_movers_up"
     ]
   },
   {
@@ -129,6 +129,23 @@
     "screens": [
       "oversold_bounce",
       "big_movers_down"
+    ]
+  },
+  {
+    "symbol": "ATEN",
+    "strategy": "momentum_breakout",
+    "trigger": "breakout",
+    "regime": "uptrend",
+    "category": "momentum_candidate",
+    "confluence": 3,
+    "price_at_signal": 44.38,
+    "rsi_at_signal": 77.7,
+    "stdev_20": 0.0434,
+    "vol_ratio": 1.6,
+    "date_added": "2026-12-18",
+    "screens": [
+      "unusual_volume",
+      "big_movers_up"
     ]
   }
 ]
