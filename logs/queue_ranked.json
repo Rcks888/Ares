@@ -1,5 +1,27 @@
 [
   {
+    "symbol": "FRVO",
+    "strategy": "momentum_breakout",
+    "trigger": "breakout",
+    "regime": "uptrend",
+    "category": "momentum_candidate",
+    "confluence": 3,
+    "price_at_signal": 18.08,
+    "rsi_at_signal": 69.3,
+    "stdev_20": 0.0898,
+    "vol_ratio": 2.1,
+    "date_added": "2026-12-17",
+    "screens": [
+      "unusual_volume",
+      "big_movers_up"
+    ],
+    "checked_at": "2026-12-21T21:00:40",
+    "drift_pct": -1.49,
+    "rsi": 50.0,
+    "ema20_ok": true,
+    "live_price": 17.81
+  },
+  {
     "symbol": "MRP",
     "strategy": "mean_reversion",
     "trigger": "oversold+volume+sma_support",
@@ -15,11 +37,11 @@
       "unusual_volume",
       "oversold_bounce"
     ],
-    "checked_at": "2026-12-21T13:30:29",
-    "drift_pct": 0.41,
+    "checked_at": "2026-12-21T21:00:40",
+    "drift_pct": 2.71,
     "rsi": 50.0,
     "ema20_ok": true,
-    "live_price": 22.26
+    "live_price": 22.77
   },
   {
     "symbol": "ATEN",
@@ -37,33 +59,11 @@
       "unusual_volume",
       "big_movers_up"
     ],
-    "checked_at": "2026-12-21T13:30:31",
-    "drift_pct": -0.43,
+    "checked_at": "2026-12-21T21:00:40",
+    "drift_pct": 3.04,
     "rsi": 50.0,
     "ema20_ok": true,
-    "live_price": 44.19
-  },
-  {
-    "symbol": "FRVO",
-    "strategy": "momentum_breakout",
-    "trigger": "breakout",
-    "regime": "uptrend",
-    "category": "momentum_candidate",
-    "confluence": 3,
-    "price_at_signal": 18.08,
-    "rsi_at_signal": 69.3,
-    "stdev_20": 0.0898,
-    "vol_ratio": 2.1,
-    "date_added": "2026-12-17",
-    "screens": [
-      "unusual_volume",
-      "big_movers_up"
-    ],
-    "checked_at": "2026-12-21T13:30:29",
-    "drift_pct": -2.77,
-    "rsi": 50.0,
-    "ema20_ok": true,
-    "live_price": 17.58
+    "live_price": 45.73
   },
   {
     "symbol": "SWX",
@@ -80,11 +80,11 @@
     "screens": [
       "oversold_bounce"
     ],
-    "checked_at": "2026-12-21T13:30:30",
-    "drift_pct": -0.37,
+    "checked_at": "2026-12-21T21:00:41",
+    "drift_pct": 0.43,
     "rsi": 50.0,
     "ema20_ok": true,
-    "live_price": 81.07
+    "live_price": 81.72
   },
   {
     "symbol": "AFL",
@@ -101,11 +101,11 @@
     "screens": [
       "oversold_bounce"
     ],
-    "checked_at": "2026-12-21T13:30:30",
-    "drift_pct": 1.06,
+    "checked_at": "2026-12-21T21:00:41",
+    "drift_pct": 1.35,
     "rsi": 50.0,
     "ema20_ok": true,
-    "live_price": 113.63
+    "live_price": 113.96
   },
   {
     "symbol": "PFE",
@@ -123,10 +123,10 @@
       "oversold_bounce",
       "big_movers_down"
     ],
-    "checked_at": "2026-12-21T13:30:31",
-    "drift_pct": 1.1,
+    "checked_at": "2026-12-21T21:00:42",
+    "drift_pct": 2.34,
     "rsi": 50.0,
     "ema20_ok": true,
-    "live_price": 25.79
+    "live_price": 26.11
   }
 ]

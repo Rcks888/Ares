@@ -1,3 +1,12 @@
 candidates_screened:103
-signals_found:0
-signal_details:
+signals_found:3
+signal_details:AGLT | momentum_breakout | conf3 | uptrend
+  Price: $16.17 | RSI: 75.2 | Vol: 1.84x
+  Buy: $150 (9.3 shares)
+  SL: $13.00 | TP: $19.08 (+18%) | TS: 10%|||HAWK | momentum_breakout | conf3 | uptrend
+  Price: $22.99 | RSI: 68.5 | Vol: 2.2x
+  Buy: $150 (6.5 shares)
+  SL: $20.92 | TP: $27.13 (+18%) | TS: 10%|||LYNX | momentum_breakout | conf3 | uptrend
+  Price: $17.50 | RSI: 66.5 | Vol: 2.27x
+  Buy: $150 (8.6 shares)
+  SL: $15.83 | TP: $20.65 (+18%) | TS: 10%

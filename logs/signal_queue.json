@@ -1,5 +1,22 @@
 [
   {
+    "symbol": "FRVO",
+    "strategy": "momentum_breakout",
+    "trigger": "breakout",
+    "regime": "uptrend",
+    "category": "momentum_candidate",
+    "confluence": 3,
+    "price_at_signal": 18.08,
+    "rsi_at_signal": 69.3,
+    "stdev_20": 0.0898,
+    "vol_ratio": 2.1,
+    "date_added": "2026-12-17",
+    "screens": [
+      "unusual_volume",
+      "big_movers_up"
+    ]
+  },
+  {
     "symbol": "MRP",
     "strategy": "mean_reversion",
     "trigger": "oversold+volume+sma_support",
@@ -28,23 +45,6 @@
     "stdev_20": 0.0434,
     "vol_ratio": 1.6,
     "date_added": "2026-12-18",
-    "screens": [
-      "unusual_volume",
-      "big_movers_up"
-    ]
-  },
-  {
-    "symbol": "FRVO",
-    "strategy": "momentum_breakout",
-    "trigger": "breakout",
-    "regime": "uptrend",
-    "category": "momentum_candidate",
-    "confluence": 3,
-    "price_at_signal": 18.08,
-    "rsi_at_signal": 69.3,
-    "stdev_20": 0.0898,
-    "vol_ratio": 2.1,
-    "date_added": "2026-12-17",
     "screens": [
       "unusual_volume",
       "big_movers_up"
@@ -97,6 +97,57 @@
     "screens": [
       "oversold_bounce",
       "big_movers_down"
+    ]
+  },
+  {
+    "symbol": "AGLT",
+    "strategy": "momentum_breakout",
+    "trigger": "breakout",
+    "regime": "uptrend",
+    "category": "momentum_candidate",
+    "confluence": 3,
+    "price_at_signal": 16.17,
+    "rsi_at_signal": 75.2,
+    "stdev_20": 0.0979,
+    "vol_ratio": 1.84,
+    "date_added": "2026-12-21",
+    "screens": [
+      "unusual_volume",
+      "big_movers_up"
+    ]
+  },
+  {
+    "symbol": "HAWK",
+    "strategy": "momentum_breakout",
+    "trigger": "breakout",
+    "regime": "uptrend",
+    "category": "momentum_candidate",
+    "confluence": 3,
+    "price_at_signal": 22.99,
+    "rsi_at_signal": 68.5,
+    "stdev_20": 0.045,
+    "vol_ratio": 2.2,
+    "date_added": "2026-12-21",
+    "screens": [
+      "unusual_volume",
+      "big_movers_up"
+    ]
+  },
+  {
+    "symbol": "LYNX",
+    "strategy": "momentum_breakout",
+    "trigger": "breakout",
+    "regime": "uptrend",
+    "category": "momentum_candidate",
+    "confluence": 3,
+    "price_at_signal": 17.5,
+    "rsi_at_signal": 66.5,
+    "stdev_20": 0.0478,
+    "vol_ratio": 2.27,
+    "date_added": "2026-12-21",
+    "screens": [
+      "unusual_volume",
+      "big_movers_up"
     ]
   }
 ]
