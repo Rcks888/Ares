@@ -5588,6 +5588,37 @@ Separate checkout `~/Olympus/Ares_i4s1`, branch `ops/issue4-stage1` from
   Next reviewed target: stage 1 deployment (merge, VPS pull, pre/post
   inspection, rollback), not before January.
 
+### 2026-12-22 (Tue) — cycles 14–21 Dec, weekly checkpoint for week 14–18 Dec (held late)
+
+Owner busy Fri 18 Dec; checkpoint held Tue 22 Dec. Inspected from base
+`8863918`: 24 cycles, `cbf3600` (14 Dec 13:31) … `a0b7551` (21 Dec 21:01),
+none missing.
+
+- **Admission tool: PASS** on all 24, 0 open episodes, 0 unknown.
+  **Monitor tool: PASS** on all six days.
+- Heartbeats 24, all `scheduled`; attempted = written, 0 write failures,
+  0 incomplete; `repository_commit` = parent on every cycle. No health
+  lines. Commits touch `logs/` only.
+- **Parity: 60 records, 49 MATCH, 11 `DECISION_CHANGING_MISMATCH`, all LIND.**
+  The dual-precision peak again (ITUB 8–9 Oct, RRC and BRZE late Oct). The
+  11 Dec fill stored the peak unrounded (`40.450409847259515`); the
+  `tracker_v3_2dp` shadow rounds it to `40.45` and returns `state_update`
+  where inline returns `hold`. Stops (35.28) and exit decisions identical in
+  every record. First non-entry-day evaluation was 14 Dec 21:00 (the two
+  earlier records were entry-day skips, MATCH). It clears at LIND's first
+  new high. Classification remains a review decision; not reclassified.
+- **Trading:** no fills, no closes. 5/5 slots: TMO, SGRY, BRZE, TBBB, LIND.
+  SGRY peak $27.16 against TP $27.47. Queue 9/10 at 21 Dec close: FRVO,
+  MRP, ATEN, SWX, AFL, PFE, AGLT, HAWK, LYNX. Expired on age: ARXS, NDAQ
+  (14 Dec), RYTM, MET, AAP (21 Dec). Dropped on drift: BRVE 15 Dec 21:01
+  (−7.05%).
+- **Checkpoint, week 14–18 Dec:** target met Mon 14 Dec (stage 1 approved
+  at `1bdd65e`, recorded `8863918`).
+- **Week 21–25 Dec target: none (holiday week).** Thu 24 Dec NYSE closes
+  13:00 ET (18:00 UTC), after both monitors; Fri 25 Dec market closed and
+  owner's holiday. Inspect and record the cycles only. Week 28 Dec – 1 Jan:
+  no target either (1 Jan closed). Stage 1 deployment review: week of 4 Jan.
+
 ### [DATE TEMPLATE — Copy for new days]
 
 ### Mon DD, 2026 (Day)
