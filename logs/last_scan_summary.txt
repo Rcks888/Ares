@@ -1,6 +1,6 @@
 candidates_screened:103
 signals_found:1
 signal_details:AGLT | momentum_breakout | conf3 | uptrend
-  Price: $16.17 | RSI: 75.2 | Vol: 1.94x
-  Buy: $150 (9.3 shares)
-  SL: $13.00 | TP: $19.08 (+18%) | TS: 10%
+  Price: $15.82 | RSI: 76.2 | Vol: 1.74x
+  Buy: $150 (9.5 shares)
+  SL: $12.69 | TP: $18.67 (+18%) | TS: 10%
