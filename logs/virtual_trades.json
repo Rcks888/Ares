@@ -505,7 +505,7 @@
     "pnl_pct": null,
     "pnl_after_costs": null,
     "version": "3.0",
-    "holding_days": 91
+    "holding_days": 92
   },
   {
     "symbol": "WBD",
@@ -813,7 +813,7 @@
     },
     "shadow": {
       "active": true,
-      "days_tracked": 12,
+      "days_tracked": 13,
       "max_days": 30,
       "peak_after_exit": 490.1,
       "trough_after_exit": 455.24,
@@ -821,7 +821,7 @@
       "trough_date": "2026-12-15",
       "missed_upside_pct": 3.14,
       "avoided_downside_pct": 4.19,
-      "latest_price": 470.05
+      "latest_price": 472.32
     }
   },
   {
@@ -1610,8 +1610,8 @@
     "position_size": 149.0,
     "stop_loss": 18.27,
     "take_profit": 27.47,
-    "trailing_stop": 24.44,
-    "peak_price": 27.16,
+    "trailing_stop": 24.52,
+    "peak_price": 27.24,
     "rsi_at_entry": 84.6,
     "vol_at_entry": 2.18,
     "stdev_20": 0.1077,
@@ -1638,7 +1638,7 @@
     "pnl_pct": null,
     "pnl_after_costs": null,
     "version": "3.0",
-    "holding_days": 54
+    "holding_days": 55
   },
   {
     "symbol": "RRC",
@@ -1762,7 +1762,7 @@
     "pnl_pct": null,
     "pnl_after_costs": null,
     "version": "3.0",
-    "holding_days": 53
+    "holding_days": 54
   },
   {
     "symbol": "TBBB",
@@ -1810,7 +1810,7 @@
     "pnl_pct": null,
     "pnl_after_costs": null,
     "version": "3.0",
-    "holding_days": 47
+    "holding_days": 48
   },
   {
     "symbol": "LIND",
@@ -1858,6 +1858,6 @@
     "pnl_pct": null,
     "pnl_after_costs": null,
     "version": "3.0",
-    "holding_days": 10
+    "holding_days": 11
   }
 ]

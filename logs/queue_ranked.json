@@ -1,5 +1,71 @@
 [
   {
+    "symbol": "AGLT",
+    "strategy": "momentum_breakout",
+    "trigger": "breakout",
+    "regime": "uptrend",
+    "category": "momentum_candidate",
+    "confluence": 3,
+    "price_at_signal": 16.17,
+    "rsi_at_signal": 75.2,
+    "stdev_20": 0.0979,
+    "vol_ratio": 1.84,
+    "date_added": "2026-12-21",
+    "screens": [
+      "unusual_volume",
+      "big_movers_up"
+    ],
+    "checked_at": "2026-12-22T13:30:37",
+    "drift_pct": 0.0,
+    "rsi": 50.0,
+    "ema20_ok": true,
+    "live_price": 16.17
+  },
+  {
+    "symbol": "HAWK",
+    "strategy": "momentum_breakout",
+    "trigger": "breakout",
+    "regime": "uptrend",
+    "category": "momentum_candidate",
+    "confluence": 3,
+    "price_at_signal": 22.99,
+    "rsi_at_signal": 68.5,
+    "stdev_20": 0.045,
+    "vol_ratio": 2.2,
+    "date_added": "2026-12-21",
+    "screens": [
+      "unusual_volume",
+      "big_movers_up"
+    ],
+    "checked_at": "2026-12-22T13:30:38",
+    "drift_pct": 0.04,
+    "rsi": 50.0,
+    "ema20_ok": true,
+    "live_price": 23.0
+  },
+  {
+    "symbol": "LYNX",
+    "strategy": "momentum_breakout",
+    "trigger": "breakout",
+    "regime": "uptrend",
+    "category": "momentum_candidate",
+    "confluence": 3,
+    "price_at_signal": 17.5,
+    "rsi_at_signal": 66.5,
+    "stdev_20": 0.0478,
+    "vol_ratio": 2.27,
+    "date_added": "2026-12-21",
+    "screens": [
+      "unusual_volume",
+      "big_movers_up"
+    ],
+    "checked_at": "2026-12-22T13:30:38",
+    "drift_pct": -0.06,
+    "rsi": 50.0,
+    "ema20_ok": true,
+    "live_price": 17.49
+  },
+  {
     "symbol": "FRVO",
     "strategy": "momentum_breakout",
     "trigger": "breakout",
@@ -15,7 +81,7 @@
       "unusual_volume",
       "big_movers_up"
     ],
-    "checked_at": "2026-12-21T21:00:40",
+    "checked_at": "2026-12-22T13:30:36",
     "drift_pct": -1.49,
     "rsi": 50.0,
     "ema20_ok": true,
@@ -37,7 +103,7 @@
       "unusual_volume",
       "oversold_bounce"
     ],
-    "checked_at": "2026-12-21T21:00:40",
+    "checked_at": "2026-12-22T13:30:36",
     "drift_pct": 2.71,
     "rsi": 50.0,
     "ema20_ok": true,
@@ -59,11 +125,11 @@
       "unusual_volume",
       "big_movers_up"
     ],
-    "checked_at": "2026-12-21T21:00:40",
-    "drift_pct": 3.04,
+    "checked_at": "2026-12-22T13:30:37",
+    "drift_pct": 2.95,
     "rsi": 50.0,
     "ema20_ok": true,
-    "live_price": 45.73
+    "live_price": 45.69
   },
   {
     "symbol": "SWX",
@@ -80,53 +146,10 @@
     "screens": [
       "oversold_bounce"
     ],
-    "checked_at": "2026-12-21T21:00:41",
-    "drift_pct": 0.43,
+    "checked_at": "2026-12-22T13:30:37",
+    "drift_pct": 0.44,
     "rsi": 50.0,
     "ema20_ok": true,
-    "live_price": 81.72
-  },
-  {
-    "symbol": "AFL",
-    "strategy": "mean_reversion",
-    "trigger": "oversold+sma_support",
-    "regime": "range",
-    "category": "reversal_candidate",
-    "confluence": 2,
-    "price_at_signal": 112.44,
-    "rsi_at_signal": 30.0,
-    "stdev_20": 0.0146,
-    "vol_ratio": 1.0,
-    "date_added": "2026-12-16",
-    "screens": [
-      "oversold_bounce"
-    ],
-    "checked_at": "2026-12-21T21:00:41",
-    "drift_pct": 1.35,
-    "rsi": 50.0,
-    "ema20_ok": true,
-    "live_price": 113.96
-  },
-  {
-    "symbol": "PFE",
-    "strategy": "mean_reversion",
-    "trigger": "oversold+sma_support",
-    "regime": "range",
-    "category": "reversal_candidate",
-    "confluence": 2,
-    "price_at_signal": 25.51,
-    "rsi_at_signal": 29.8,
-    "stdev_20": 0.0188,
-    "vol_ratio": 1.49,
-    "date_added": "2026-12-16",
-    "screens": [
-      "oversold_bounce",
-      "big_movers_down"
-    ],
-    "checked_at": "2026-12-21T21:00:42",
-    "drift_pct": 2.34,
-    "rsi": 50.0,
-    "ema20_ok": true,
-    "live_price": 26.11
+    "live_price": 81.73
   }
 ]
