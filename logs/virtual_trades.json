@@ -505,7 +505,7 @@
     "pnl_pct": null,
     "pnl_after_costs": null,
     "version": "3.0",
-    "holding_days": 92
+    "holding_days": 93
   },
   {
     "symbol": "WBD",
@@ -813,7 +813,7 @@
     },
     "shadow": {
       "active": true,
-      "days_tracked": 13,
+      "days_tracked": 14,
       "max_days": 30,
       "peak_after_exit": 490.1,
       "trough_after_exit": 455.24,
@@ -1638,7 +1638,7 @@
     "pnl_pct": null,
     "pnl_after_costs": null,
     "version": "3.0",
-    "holding_days": 55
+    "holding_days": 56
   },
   {
     "symbol": "RRC",
@@ -1762,7 +1762,7 @@
     "pnl_pct": null,
     "pnl_after_costs": null,
     "version": "3.0",
-    "holding_days": 54
+    "holding_days": 55
   },
   {
     "symbol": "TBBB",
@@ -1810,7 +1810,7 @@
     "pnl_pct": null,
     "pnl_after_costs": null,
     "version": "3.0",
-    "holding_days": 48
+    "holding_days": 49
   },
   {
     "symbol": "LIND",
@@ -1858,6 +1858,6 @@
     "pnl_pct": null,
     "pnl_after_costs": null,
     "version": "3.0",
-    "holding_days": 11
+    "holding_days": 12
   }
 ]
