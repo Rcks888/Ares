@@ -1,22 +1,5 @@
 [
   {
-    "symbol": "AGLT",
-    "strategy": "momentum_breakout",
-    "trigger": "breakout",
-    "regime": "uptrend",
-    "category": "momentum_candidate",
-    "confluence": 3,
-    "price_at_signal": 16.17,
-    "rsi_at_signal": 75.2,
-    "stdev_20": 0.0979,
-    "vol_ratio": 1.84,
-    "date_added": "2026-12-21",
-    "screens": [
-      "unusual_volume",
-      "big_movers_up"
-    ]
-  },
-  {
     "symbol": "HAWK",
     "strategy": "momentum_breakout",
     "trigger": "breakout",
@@ -48,6 +31,23 @@
     "screens": [
       "unusual_volume",
       "big_movers_up"
+    ]
+  },
+  {
+    "symbol": "AGLT",
+    "strategy": "momentum_breakout",
+    "trigger": "breakout",
+    "regime": "uptrend",
+    "category": "reversal_candidate",
+    "confluence": 3,
+    "price_at_signal": 14.56,
+    "rsi_at_signal": 76.1,
+    "stdev_20": 0.1034,
+    "vol_ratio": 1.91,
+    "date_added": "2026-12-23",
+    "screens": [
+      "unusual_volume",
+      "big_movers_down"
     ]
   }
 ]
