@@ -505,7 +505,7 @@
     "pnl_pct": null,
     "pnl_after_costs": null,
     "version": "3.0",
-    "holding_days": 93
+    "holding_days": 94
   },
   {
     "symbol": "WBD",
@@ -813,7 +813,7 @@
     },
     "shadow": {
       "active": true,
-      "days_tracked": 14,
+      "days_tracked": 15,
       "max_days": 30,
       "peak_after_exit": 490.1,
       "trough_after_exit": 455.24,
@@ -821,7 +821,7 @@
       "trough_date": "2026-12-15",
       "missed_upside_pct": 3.14,
       "avoided_downside_pct": 4.19,
-      "latest_price": 472.32
+      "latest_price": 478.6
     }
   },
   {
@@ -1605,21 +1605,21 @@
     "entry_price": 23.28,
     "entry_slippage": 0.0233,
     "entry_commission": 1.0,
-    "shares": 6.4,
+    "shares": 3.2,
     "original_shares": 6.4,
     "position_size": 149.0,
     "stop_loss": 18.27,
     "take_profit": 27.47,
-    "trailing_stop": 24.52,
-    "peak_price": 27.24,
+    "trailing_stop": 25.06,
+    "peak_price": 27.84,
     "rsi_at_entry": 84.6,
     "vol_at_entry": 2.18,
     "stdev_20": 0.1077,
     "stdev_fallback": false,
     "strength": "medium",
-    "scaled_out": false,
-    "scale_out_price": null,
-    "scale_out_date": null,
+    "scaled_out": true,
+    "scale_out_price": 27.81,
+    "scale_out_date": "2026-12-23",
     "from_queue": false,
     "sample_phase": "clean_v3",
     "contaminated": false,
@@ -1633,12 +1633,16 @@
     "exit_reason": null,
     "exit_slippage": null,
     "exit_commission": null,
-    "total_commission": 1.0,
+    "total_commission": 2.0,
     "pnl": null,
     "pnl_pct": null,
     "pnl_after_costs": null,
     "version": "3.0",
-    "holding_days": 56
+    "holding_days": 57,
+    "scale_out_commission": 1.0,
+    "scale_out_shares": 3.2,
+    "scale_out_pnl": 14.5,
+    "scale_out_pnl_pct": 19.47
   },
   {
     "symbol": "RRC",
@@ -1762,7 +1766,7 @@
     "pnl_pct": null,
     "pnl_after_costs": null,
     "version": "3.0",
-    "holding_days": 55
+    "holding_days": 56
   },
   {
     "symbol": "TBBB",
@@ -1810,7 +1814,7 @@
     "pnl_pct": null,
     "pnl_after_costs": null,
     "version": "3.0",
-    "holding_days": 49
+    "holding_days": 50
   },
   {
     "symbol": "LIND",
@@ -1858,6 +1862,6 @@
     "pnl_pct": null,
     "pnl_after_costs": null,
     "version": "3.0",
-    "holding_days": 12
+    "holding_days": 13
   }
 ]
