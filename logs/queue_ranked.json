@@ -15,32 +15,10 @@
       "unusual_volume",
       "big_movers_up"
     ],
-    "checked_at": "2026-12-25T21:00:22",
+    "checked_at": "2026-12-28T13:30:25",
     "drift_pct": 0.0,
     "rsi": 50.0,
     "ema20_ok": true,
     "live_price": 17.86
-  },
-  {
-    "symbol": "HAWK",
-    "strategy": "momentum_breakout",
-    "trigger": "breakout",
-    "regime": "uptrend",
-    "category": "momentum_candidate",
-    "confluence": 3,
-    "price_at_signal": 22.99,
-    "rsi_at_signal": 68.5,
-    "stdev_20": 0.045,
-    "vol_ratio": 2.2,
-    "date_added": "2026-12-21",
-    "screens": [
-      "unusual_volume",
-      "big_movers_up"
-    ],
-    "checked_at": "2026-12-25T21:00:22",
-    "drift_pct": -4.44,
-    "rsi": 50.0,
-    "ema20_ok": true,
-    "live_price": 21.97
   }
 ]

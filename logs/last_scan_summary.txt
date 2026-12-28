@@ -1,4 +1,4 @@
-candidates_screened:88
+candidates_screened:103
 signals_found:1
 signal_details:AGLT | momentum_breakout | conf3 | uptrend
   Price: $17.86 | RSI: 77.9 | Vol: 2.21x

@@ -15,22 +15,5 @@
       "unusual_volume",
       "big_movers_up"
     ]
-  },
-  {
-    "symbol": "HAWK",
-    "strategy": "momentum_breakout",
-    "trigger": "breakout",
-    "regime": "uptrend",
-    "category": "momentum_candidate",
-    "confluence": 3,
-    "price_at_signal": 22.99,
-    "rsi_at_signal": 68.5,
-    "stdev_20": 0.045,
-    "vol_ratio": 2.2,
-    "date_added": "2026-12-21",
-    "screens": [
-      "unusual_volume",
-      "big_movers_up"
-    ]
   }
 ]
