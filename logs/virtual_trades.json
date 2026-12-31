@@ -505,7 +505,7 @@
     "pnl_pct": null,
     "pnl_after_costs": null,
     "version": "3.0",
-    "holding_days": 100
+    "holding_days": 101
   },
   {
     "symbol": "WBD",
@@ -813,7 +813,7 @@
     },
     "shadow": {
       "active": true,
-      "days_tracked": 21,
+      "days_tracked": 22,
       "max_days": 30,
       "peak_after_exit": 490.1,
       "trough_after_exit": 455.24,
@@ -821,7 +821,7 @@
       "trough_date": "2026-12-15",
       "missed_upside_pct": 3.14,
       "avoided_downside_pct": 4.19,
-      "latest_price": 479.48
+      "latest_price": 473.82
     }
   },
   {
@@ -1638,7 +1638,7 @@
     "pnl_pct": null,
     "pnl_after_costs": null,
     "version": "3.0",
-    "holding_days": 63,
+    "holding_days": 64,
     "scale_out_commission": 1.0,
     "scale_out_shares": 3.2,
     "scale_out_pnl": 14.5,
@@ -1766,7 +1766,7 @@
     "pnl_pct": null,
     "pnl_after_costs": null,
     "version": "3.0",
-    "holding_days": 62
+    "holding_days": 63
   },
   {
     "symbol": "TBBB",
@@ -1814,7 +1814,7 @@
     "pnl_pct": null,
     "pnl_after_costs": null,
     "version": "3.0",
-    "holding_days": 56
+    "holding_days": 57
   },
   {
     "symbol": "LIND",
@@ -1862,6 +1862,6 @@
     "pnl_pct": null,
     "pnl_after_costs": null,
     "version": "3.0",
-    "holding_days": 19
+    "holding_days": 20
   }
 ]
